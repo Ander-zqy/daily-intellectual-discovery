@@ -1,3 +1,5 @@
+![Daily Discovery illustrated cover](assets/discovery-banner.svg)
+
 # DAILY / DISCOVERY
 
 ### A small window into big ideas.
@@ -5,6 +7,8 @@
 Research, technology and ideas worth exploring — from the atomic scale to the wider world.
 
 ---
+
+> **A visual Today page is included:** [view the source](index.html). It reads the latest daily JSON automatically when hosted as a website.
 
 ## THE LATEST ISSUE
 
