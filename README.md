@@ -1,4 +1,4 @@
-![Daily Discovery illustrated cover](assets/discovery-banner.svg)
+![Minimal glass lens background](assets/glass-lens.png)
 
 # DAILY / DISCOVERY
 
@@ -8,7 +8,7 @@ Research, technology and ideas worth exploring — from the atomic scale to the 
 
 ---
 
-> **A visual Today page is included:** [view the source](index.html). It reads the latest daily JSON automatically when hosted as a website.
+> **A visual Today page is included:** [open the Today page](https://ander-zqy.github.io/daily-intellectual-discovery/). It reads the latest daily JSON automatically when hosted as a website.
 
 ## THE LATEST ISSUE
 
