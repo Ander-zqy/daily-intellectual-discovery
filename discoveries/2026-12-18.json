@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "resources": [
+    {
+      "id": "https://doi.org/10.1038/s41563-026-02817-x",
+      "title": "Single-scan three-dimensional atomic imaging via electron ptychographic interferometry",
+      "category": "research_paper",
+      "url": "https://www.nature.com/articles/s41563-026-02817-x",
+      "source": "Li et al., Nature Materials",
+      "publishedDate": "2026-12-01",
+      "estimatedMinutes": null,
+      "summary": "Electron ptychographic interferometry extracts depth-sensitive information from the electron exit wave to recover three-dimensional atomic coordinates from a single scan.",
+      "whyItMatters": "The work reports picometre axial precision without a tilt series and demonstrates measurement of out-of-plane reconstruction in twisted bilayer graphene.",
+      "connection": "Connects electron ptychography, 4D-STEM and the physical meaning of electron-wave amplitude to atomic structure.",
+      "tags": [
+        "ptychography",
+        "4D-STEM",
+        "atomic imaging"
+      ]
+    },
+    {
+      "id": "https://pme.uchicago.edu/news-events/news/imax-4d-nanoparticles-researchers-invent-new-way-see-down-atomic-level",
+      "title": "Nanoparticles in motion: autonomous liquid-cell electron tomography",
+      "category": "scientific_news",
+      "url": "https://pme.uchicago.edu/news-events/news/imax-4d-nanoparticles-researchers-invent-new-way-see-down-atomic-level",
+      "source": "University of Chicago Pritzker School of Molecular Engineering",
+      "publishedDate": "2026-12-15",
+      "estimatedMinutes": null,
+      "summary": "Automated liquid-cell electron tomography repeatedly reconstructs nanoparticle shapes in three dimensions to track how they change over time.",
+      "whyItMatters": "Time-resolved 3D observations can help researchers study particle transformations in liquid environments; atomic-resolution imaging of moving molecules remains a future goal.",
+      "connection": "Links in situ TEM, tomography and the study of materials in working environments.",
+      "tags": [
+        "in situ TEM",
+        "nanoparticles",
+        "tomography"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1038/s41592-026-03312-6",
+      "title": "Embodied intelligence enables agentic automation in microscopy",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1038/s41592-026-03312-6",
+      "source": "Huang et al., Nature Methods",
+      "publishedDate": "2026-12-09",
+      "estimatedMinutes": null,
+      "summary": "A semi-autonomous microscope system uses general-purpose AI to plan actions, identify target regions and optimize imaging parameters.",
+      "whyItMatters": "The research explores a feedback loop between scientific intent, sensing and instrument control; the reported work concerns microscopy of biological processes.",
+      "connection": "Introduces how AI may assist the experimental workflow, beyond analyzing images after acquisition.",
+      "tags": [
+        "AI",
+        "microscopy",
+        "automation"
+      ]
+    }
+  ]
+}
