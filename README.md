@@ -12,16 +12,19 @@ Research, technology and ideas worth exploring — from the atomic scale to the 
 
 ## THE LATEST ISSUE
 
-### [December 18, 2026 →](discoveries/2026-12-18.md)
+### [December 19, 2026 →](discoveries/2026-12-19.md)
 
-**01 · RESEARCH** — [A single scan, a three-dimensional atomic picture](https://www.nature.com/articles/s41563-026-02817-x)  
-An electron-wave method explores atomic positions in three dimensions.
+**RESEARCH · CRYSTALLOGRAPHY** — [Giving fragile crystals a clearer diffraction signal](https://www.nature.com/articles/s41598-026-84499-8)  
+Precession serial electron diffraction helps resolve beam-sensitive structures.
 
-**02 · IN SITU** — [Watching nanoparticles change in liquid](https://pme.uchicago.edu/news-events/news/imax-4d-nanoparticles-researchers-invent-new-way-see-down-atomic-level)  
-Three-dimensional tomography gains a fourth dimension: time.
+**RESEARCH · AI** — [Using diffraction to guide thin-film growth](https://doi.org/10.1126/sciadv.aeh2935)  
+Computer vision connects real-time observation to synthesis decisions.
 
-**03 · AI & SCIENCE** — [A microscope that helps plan its next move](https://doi.org/10.1038/s41592-026-03312-6)  
-A semi-autonomous system connects reasoning, observation and instrument control.
+**LAB TO INDUSTRY** — [Why an autonomous battery lab still needs people](https://www.anl.gov/article/navigating-the-path-to-autonomy-what-it-really-takes-to-build-an-airfree-laboratory-for-autonomous)  
+Reliable measurements and careful experimental design make automation useful.
+
+**INDUSTRY** — [A new initiative for materials discovery](https://press.aboutamazon.com/2026/12/amazon-launches-discovery-labs-to-find-new-materials-faster)  
+A planned program explores materials that must work at industrial scale.
 
 ---
 
