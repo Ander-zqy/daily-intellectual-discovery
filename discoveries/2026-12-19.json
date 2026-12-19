@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-19",
+  "resources": [
+    {
+      "id": "https://doi.org/10.1038/s41598-026-84499-8",
+      "title": "Straightforward structure determination of beam-sensitive low-symmetry compounds at room temperature by precession SerialED",
+      "category": "research_paper",
+      "url": "https://www.nature.com/articles/s41598-026-84499-8",
+      "source": "Andrusenko et al., Scientific Reports",
+      "publishedDate": "2026-12-16",
+      "estimatedMinutes": null,
+      "summary": "Can electron diffraction resolve beam-sensitive crystals with relatively low symmetry? The researchers combine serial electron diffraction with beam precession to improve reflection intensities and determine inorganic and organic structures down to monoclinic symmetry.",
+      "whyItMatters": "The work demonstrates room-temperature structure determination with good geometrical accuracy for the tested materials, offering a route to study sensitive crystals while distributing exposures across many crystals.",
+      "connection": "Connects your Bragg diffraction and crystallography studies with TEM, diffraction intensity and electron-beam damage (电子束损伤).",
+      "tags": [
+        "electron diffraction",
+        "crystallography",
+        "TEM",
+        "beam damage"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1126/sciadv.aeh2935",
+      "title": "Autonomous epitaxial atomic-layer synthesis via real-time computer vision of electron diffraction",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1126/sciadv.aeh2935",
+      "source": "Liang et al., Science Advances",
+      "publishedDate": "2026-12-04",
+      "estimatedMinutes": null,
+      "summary": "Can diffraction data guide thin-film growth while experiments are running? The authors use frame-by-frame computer vision of electron diffraction in a closed-loop search for conditions that produce a phase-pure metastable oxide film.",
+      "whyItMatters": "The experimental workflow connects structural measurement with decisions about the next synthesis conditions, showing a possible route toward more autonomous materials manufacturing.",
+      "connection": "Links diffraction patterns, crystal growth and AI to an industrial question: how can a desired thin-film phase be made reliably?",
+      "tags": [
+        "electron diffraction",
+        "thin films",
+        "AI",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "https://www.anl.gov/article/navigating-the-path-to-autonomy-what-it-really-takes-to-build-an-airfree-laboratory-for-autonomous",
+      "title": "Navigating the path to autonomy: What it really takes to build an air-free laboratory for autonomous discovery",
+      "category": "scientific_news",
+      "url": "https://www.anl.gov/article/navigating-the-path-to-autonomy-what-it-really-takes-to-build-an-airfree-laboratory-for-autonomous",
+      "source": "Argonne National Laboratory",
+      "publishedDate": "2026-12-15",
+      "estimatedMinutes": 7,
+      "summary": "An Argonne team describes the practical work behind automating experiments on air-sensitive battery solvents, including glovebox operation, compatible equipment and reliable sample handling.",
+      "whyItMatters": "Its glovebox-based system tested hundreds of samples per week; the account shows why chemistry, reliable measurements and human judgment remain essential to automation.",
+      "connection": "Useful for your interest in taking research toward industrial battery applications and in understanding how experimental workflows are built.",
+      "tags": [
+        "batteries",
+        "automation",
+        "experimental design",
+        "research to industry"
+      ]
+    },
+    {
+      "id": "https://press.aboutamazon.com/2026/12/amazon-launches-discovery-labs-to-find-new-materials-faster",
+      "title": "Amazon Launches Discovery Labs to Find New Materials Faster",
+      "category": "industry",
+      "url": "https://press.aboutamazon.com/2026/12/amazon-launches-discovery-labs-to-find-new-materials-faster",
+      "source": "Amazon US Press Center",
+      "publishedDate": "2026-12-01",
+      "estimatedMinutes": 5,
+      "summary": "Amazon announced a program with Lila Sciences that combines AI-selected experiments with robotic laboratories to investigate cooling materials, packaging coatings, fuels and quantum-device defects.",
+      "whyItMatters": "The announcement connects materials discovery to cost, durability and manufacturing scale. It is a company announcement of a planned program, not evidence that its target materials have already been successfully deployed.",
+      "connection": "Offers a concrete research-to-industry case: a promising material must also work at scale and under real operating conditions.",
+      "tags": [
+        "industry",
+        "materials discovery",
+        "AI",
+        "scale-up"
+      ]
+    }
+  ]
+}
