@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "resources": [
+    {
+      "id": "https://doi.org/10.1038/s41467-026-80678-3",
+      "title": "Machine learning-driven design of copper alloys for improving strength and conductivity",
+      "category": "research_paper",
+      "url": "https://www.nature.com/articles/s41467-026-80678-3",
+      "source": "Hou et al., Nature Communications",
+      "publishedDate": "2026-12-07",
+      "estimatedMinutes": null,
+      "summary": "Can a copper alloy be made stronger without losing too much electrical conductivity? The team combined machine-learning composition screening with microstructure design and experimentally produced a Cu-Cr-Zr wire.",
+      "whyItMatters": "The reported wire combined 565.2 MPa ultimate tensile strength with 85.5% IACS conductivity, illustrating a way to address a property trade-off in a laboratory specimen.",
+      "connection": "Links dislocations, precipitation strengthening, electron scattering and AI-assisted alloy design.",
+      "tags": [
+        "copper alloys",
+        "mechanical properties",
+        "conductivity",
+        "machine learning"
+      ]
+    },
+    {
+      "id": "https://viterbischool.usc.edu/news/2026/12/teaching-a-self-driving-lab-to-discover-better-catalysts/",
+      "title": "Teaching a Self-Driving Lab to Discover Better Catalysts",
+      "category": "industry",
+      "url": "https://viterbischool.usc.edu/news/2026/12/teaching-a-self-driving-lab-to-discover-better-catalysts/",
+      "source": "USC Viterbi School of Engineering",
+      "publishedDate": "2026-12-07",
+      "estimatedMinutes": 6,
+      "summary": "The SYNTH-ON project is developing an AI-assisted flow-chemistry system to discover and test nanoscale catalysts, with a reactor designed to support both discovery and larger-scale production.",
+      "whyItMatters": "The project aims to reduce the gap between lab discovery and manufacturing. Its scale-up and accelerated development targets are goals, not yet demonstrated outcomes.",
+      "connection": "Offers a concrete example of translating nanomaterials research into industrial chemical processes.",
+      "tags": [
+        "catalysis",
+        "nanomaterials",
+        "automation",
+        "scale-up"
+      ]
+    },
+    {
+      "id": "https://news.cornell.edu/stories/2026/12/tiny-cavities-trap-light-probe-graphenes-electromagnetic-response",
+      "title": "Tiny cavities trap light to probe graphene’s electromagnetic response",
+      "category": "scientific_news",
+      "url": "https://news.cornell.edu/stories/2026/12/tiny-cavities-trap-light-probe-graphenes-electromagnetic-response",
+      "source": "Cornell Chronicle",
+      "publishedDate": "2026-12-17",
+      "estimatedMinutes": 5,
+      "summary": "Cornell researchers used strongly confining cavities and a Josephson-junction spectrometer to probe graphene with terahertz light near absolute zero.",
+      "whyItMatters": "The study offers a way to explore interactions between a material and its electromagnetic environment; potential control of other materials is a future research direction.",
+      "connection": "Introduces an interdisciplinary measurement technique linking two-dimensional materials, light and condensed-matter physics.",
+      "tags": [
+        "graphene",
+        "spectroscopy",
+        "quantum materials",
+        "characterization"
+      ]
+    }
+  ]
+}
