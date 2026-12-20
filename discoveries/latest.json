@@ -1,76 +1,59 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "resources": [
     {
-      "id": "https://doi.org/10.1038/s41467-026-80413-y",
-      "title": "Freezing guides crystallographic orientation",
+      "id": "https://doi.org/10.1038/s41467-026-80678-3",
+      "title": "Machine learning-driven design of copper alloys for improving strength and conductivity",
       "category": "research_paper",
-      "url": "https://www.nature.com/articles/s41467-026-80413-y",
-      "source": "Nature Communications",
-      "publishedDate": "2026-12-15",
-      "estimatedMinutes": null,
-      "summary": "Researchers used directional solvent freezing to organize precursors and guide crystallographic orientation in centimetre-scale covalent organic framework monoliths.",
-      "whyItMatters": "The work links a controllable processing step to crystal orientation and channel alignment; the reported method is a laboratory demonstration.",
-      "connection": "Connects crystallographic orientation and porous channels with materials processing and the user's interest in zeolites.",
-      "tags": [
-        "crystallography",
-        "porous materials",
-        "materials processing"
-      ]
-    },
-    {
-      "id": "https://doi.org/10.1093/mam/ozag127",
-      "title": "Enhancing Cepstral Analysis of 4D-STEM with Precession Electron Diffraction",
-      "category": "research_paper",
-      "url": "https://doi.org/10.1093/mam/ozag127",
-      "source": "Mis, Johnston-Peck and Holtz, Microscopy and Microanalysis",
+      "url": "https://www.nature.com/articles/s41467-026-80678-3",
+      "source": "Hou et al., Nature Communications",
       "publishedDate": "2026-12-07",
       "estimatedMinutes": null,
-      "summary": "The authors combine precession electron diffraction with 4D-STEM cepstral analysis to measure local lattice strain and polar displacement.",
-      "whyItMatters": "In a GaN reference sample, precession improved lattice-constant precision by 40%, and the team resolved sub-10-nm ferroelectric domains in lead titanate.",
-      "connection": "Links diffraction patterns, lattice strain and image interpretation to the user's 4D-STEM studies.",
+      "summary": "Can a copper alloy be made stronger without losing too much electrical conductivity? The team combined machine-learning composition screening with microstructure design and experimentally produced a Cu-Cr-Zr wire.",
+      "whyItMatters": "The reported wire combined 565.2 MPa ultimate tensile strength with 85.5% IACS conductivity, illustrating a way to address a property trade-off in a laboratory specimen.",
+      "connection": "Links dislocations, precipitation strengthening, electron scattering and AI-assisted alloy design.",
       "tags": [
-        "4D-STEM",
-        "electron diffraction",
-        "strain",
-        "characterization"
+        "copper alloys",
+        "mechanical properties",
+        "conductivity",
+        "machine learning"
       ]
     },
     {
-      "id": "https://doi.org/10.1038/s41467-026-80234-z",
-      "title": "Strain-Engineered highly lattice-mismatched epitaxial halide perovskite core-shell heterostructures",
-      "category": "research_paper",
-      "url": "https://www.nature.com/articles/s41467-026-80234-z",
-      "source": "Wang et al., Nature Communications",
-      "publishedDate": "2026-12-14",
-      "estimatedMinutes": null,
-      "summary": "Researchers created perovskite core-shell interfaces despite more than 10% lattice mismatch, with twisting and octahedral tilting accommodating interfacial strain.",
-      "whyItMatters": "The laboratory structures showed improved stability relative to CsPbI3; the results suggest a route to engineering nanoscale semiconductor interfaces.",
-      "connection": "Connects atomic structure and crystal mismatch with material stability and possible optoelectronic applications.",
+      "id": "https://viterbischool.usc.edu/news/2026/12/teaching-a-self-driving-lab-to-discover-better-catalysts/",
+      "title": "Teaching a Self-Driving Lab to Discover Better Catalysts",
+      "category": "industry",
+      "url": "https://viterbischool.usc.edu/news/2026/12/teaching-a-self-driving-lab-to-discover-better-catalysts/",
+      "source": "USC Viterbi School of Engineering",
+      "publishedDate": "2026-12-07",
+      "estimatedMinutes": 6,
+      "summary": "The SYNTH-ON project is developing an AI-assisted flow-chemistry system to discover and test nanoscale catalysts, with a reactor designed to support both discovery and larger-scale production.",
+      "whyItMatters": "The project aims to reduce the gap between lab discovery and manufacturing. Its scale-up and accelerated development targets are goals, not yet demonstrated outcomes.",
+      "connection": "Offers a concrete example of translating nanomaterials research into industrial chemical processes.",
       "tags": [
+        "catalysis",
         "nanomaterials",
-        "perovskites",
-        "strain",
-        "interfaces"
+        "automation",
+        "scale-up"
       ]
     },
     {
-      "id": "https://kaist.ac.kr/newsen/html/news/?GotoPage=1&mng_no=71330&mode=V&sval=bio",
-      "title": "KAIST Researchers Reveal How Initial Copper Surface Chemistry Determines the Cycle Life of Next-Generation EV Batteries",
+      "id": "https://news.cornell.edu/stories/2026/12/tiny-cavities-trap-light-probe-graphenes-electromagnetic-response",
+      "title": "Tiny cavities trap light to probe graphene’s electromagnetic response",
       "category": "scientific_news",
-      "url": "https://kaist.ac.kr/newsen/html/news/?GotoPage=1&mng_no=71330&mode=V&sval=bio",
-      "source": "KAIST News Center",
-      "publishedDate": "2026-12-14",
+      "url": "https://news.cornell.edu/stories/2026/12/tiny-cavities-trap-light-probe-graphenes-electromagnetic-response",
+      "source": "Cornell Chronicle",
+      "publishedDate": "2026-12-17",
       "estimatedMinutes": 5,
-      "summary": "Researchers examined how electrolyte components adsorbed on copper before the first charge affect lithium deposition and battery cycling.",
-      "whyItMatters": "They demonstrated performance changes in laboratory coin and pouch cells; commercial battery deployment and durability remain separate questions.",
-      "connection": "Connects electron microscopy and surface characterization to the user's interest in battery applications and research-to-industry translation.",
+      "summary": "Cornell researchers used strongly confining cavities and a Josephson-junction spectrometer to probe graphene with terahertz light near absolute zero.",
+      "whyItMatters": "The study offers a way to explore interactions between a material and its electromagnetic environment; potential control of other materials is a future research direction.",
+      "connection": "Introduces an interdisciplinary measurement technique linking two-dimensional materials, light and condensed-matter physics.",
       "tags": [
-        "batteries",
-        "interfaces",
-        "electron microscopy",
-        "industry"
+        "graphene",
+        "spectroscopy",
+        "quantum materials",
+        "characterization"
       ]
     }
   ]
