@@ -12,19 +12,16 @@ Research, technology and ideas worth exploring — from the atomic scale to the 
 
 ## THE LATEST ISSUE
 
-### [December 20, 2026 →](discoveries/2026-12-20.md)
+### [December 21, 2026 →](discoveries/2026-12-21.md)
 
-**CRYSTALLOGRAPHY** — [How freezing guides crystal orientation](https://www.nature.com/articles/s41467-026-80413-y)  
-A processing step shapes alignment across scales.
+**ALLOY DESIGN** — [Strength and conductivity in copper](https://www.nature.com/articles/s41467-026-80678-3)  
+Machine learning and microstructure design address a classic materials trade-off.
 
-**MICROSCOPY** — [Sharper strain measurements with 4D-STEM](https://doi.org/10.1093/mam/ozag127)  
-Precession helps researchers measure lattice distortions.
+**LAB TO INDUSTRY** — [A self-driving lab for catalysts](https://viterbischool.usc.edu/news/2026/12/teaching-a-self-driving-lab-to-discover-better-catalysts/)  
+A proposed flow reactor connects discovery and scale-up.
 
-**NANOMATERIALS** — [Interfaces built across a lattice mismatch](https://www.nature.com/articles/s41467-026-80234-z)  
-Strain engineering helps stabilize a perovskite heterostructure.
-
-**BATTERIES** — [Why copper's initial surface matters](https://kaist.ac.kr/newsen/html/news/?GotoPage=1&mng_no=71330&mode=V&sval=bio)  
-Surface chemistry influences lithium deposition and cell cycling.
+**QUANTUM MATERIALS** — [Probing graphene with light trapped in tiny cavities](https://news.cornell.edu/stories/2026/12/tiny-cavities-trap-light-probe-graphenes-electromagnetic-response)  
+A new measurement approach explores light–matter interactions.
 
 ---
 
