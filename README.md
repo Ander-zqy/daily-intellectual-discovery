@@ -12,19 +12,19 @@ Research, technology and ideas worth exploring — from the atomic scale to the 
 
 ## THE LATEST ISSUE
 
-### [December 19, 2026 →](discoveries/2026-12-19.md)
+### [December 20, 2026 →](discoveries/2026-12-20.md)
 
-**RESEARCH · CRYSTALLOGRAPHY** — [Giving fragile crystals a clearer diffraction signal](https://www.nature.com/articles/s41598-026-84499-8)  
-Precession serial electron diffraction helps resolve beam-sensitive structures.
+**CRYSTALLOGRAPHY** — [How freezing guides crystal orientation](https://www.nature.com/articles/s41467-026-80413-y)  
+A processing step shapes alignment across scales.
 
-**RESEARCH · AI** — [Using diffraction to guide thin-film growth](https://doi.org/10.1126/sciadv.aeh2935)  
-Computer vision connects real-time observation to synthesis decisions.
+**MICROSCOPY** — [Sharper strain measurements with 4D-STEM](https://doi.org/10.1093/mam/ozag127)  
+Precession helps researchers measure lattice distortions.
 
-**LAB TO INDUSTRY** — [Why an autonomous battery lab still needs people](https://www.anl.gov/article/navigating-the-path-to-autonomy-what-it-really-takes-to-build-an-airfree-laboratory-for-autonomous)  
-Reliable measurements and careful experimental design make automation useful.
+**NANOMATERIALS** — [Interfaces built across a lattice mismatch](https://www.nature.com/articles/s41467-026-80234-z)  
+Strain engineering helps stabilize a perovskite heterostructure.
 
-**INDUSTRY** — [A new initiative for materials discovery](https://press.aboutamazon.com/2026/12/amazon-launches-discovery-labs-to-find-new-materials-faster)  
-A planned program explores materials that must work at industrial scale.
+**BATTERIES** — [Why copper's initial surface matters](https://kaist.ac.kr/newsen/html/news/?GotoPage=1&mng_no=71330&mode=V&sval=bio)  
+Surface chemistry influences lithium deposition and cell cycling.
 
 ---
 
