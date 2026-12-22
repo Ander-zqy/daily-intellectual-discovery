@@ -12,16 +12,16 @@ Research, technology and ideas worth exploring — from the atomic scale to the 
 
 ## THE LATEST ISSUE
 
-### [December 21, 2026 →](discoveries/2026-12-21.md)
+### [December 22, 2026 →](discoveries/2026-12-22.md)
 
-**ALLOY DESIGN** — [Strength and conductivity in copper](https://www.nature.com/articles/s41467-026-80678-3)  
-Machine learning and microstructure design address a classic materials trade-off.
+**IN SITU MICROSCOPY** — [Watching interface defects guide oxidation](https://www.nature.com/articles/s41467-026-79705-0)  
+Line defects help shape how a metal transforms.
 
-**LAB TO INDUSTRY** — [A self-driving lab for catalysts](https://viterbischool.usc.edu/news/2026/12/teaching-a-self-driving-lab-to-discover-better-catalysts/)  
-A proposed flow reactor connects discovery and scale-up.
+**PYTHON & MICROSCOPY** — [An open-source toolkit for electron ptychography](https://www.nature.com/articles/s41524-026-01956-8)  
+Phaser connects experimental diffraction data with computational reconstruction.
 
-**QUANTUM MATERIALS** — [Probing graphene with light trapped in tiny cavities](https://news.cornell.edu/stories/2026/12/tiny-cavities-trap-light-probe-graphenes-electromagnetic-response)  
-A new measurement approach explores light–matter interactions.
+**OPTICAL IMAGING** — [Simulating ptychography with Python](https://arxiv.org/abs/2612.28415)  
+A preprint explores polarization and physics-informed reconstruction.
 
 ---
 
