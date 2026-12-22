@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "resources": [
+    {
+      "id": "https://doi.org/10.1038/s41467-026-79705-0",
+      "title": "Interfacial line defects as kinetic modulators of chemically driven phase transformations",
+      "category": "research_paper",
+      "url": "https://www.nature.com/articles/s41467-026-79705-0",
+      "source": "Nature Communications",
+      "publishedDate": "2026-12-02",
+      "estimatedMinutes": null,
+      "summary": "Can defects at a metal-oxide interface influence oxidation? Researchers used in situ electron microscopy to study how line defects move and direct mass transport as nickel oxidizes.",
+      "whyItMatters": "The experiments identify interfacial defects as active participants in oxide growth, offering a mechanistic basis for future corrosion-resistant materials.",
+      "connection": "Connects dislocations and diffusion to atomic-scale microscopy and corrosion, with possible relevance to industrial coatings.",
+      "tags": [
+        "dislocations",
+        "in situ TEM",
+        "oxidation",
+        "interfaces"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1038/s41524-026-01956-8",
+      "title": "phaser: a unified and extensible framework for fast electron ptychography",
+      "category": "research_paper",
+      "url": "https://www.nature.com/articles/s41524-026-01956-8",
+      "source": "Gilgenbach, Zhu and LeBeau, npj Computational Materials",
+      "publishedDate": "2026-01-17",
+      "estimatedMinutes": null,
+      "summary": "How can researchers make electron-ptychography reconstruction more accessible? The authors present phaser, an open-source Python framework supporting multiple reconstruction methods and computational backends.",
+      "whyItMatters": "The package provides notebook, command-line and web interfaces and was evaluated on experimental datasets; its benchmarks depend on the chosen hardware and data.",
+      "connection": "A practical example of how Python and computational reconstruction connect 4D-STEM diffraction data to electron-ptychography images.",
+      "tags": [
+        "Python",
+        "ptychography",
+        "4D-STEM",
+        "open source"
+      ]
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.28415",
+      "title": "Optimising isotropic and polarisation Fourier ptychography microscopy through open-source simulation and physics-informed deep learning",
+      "category": "research_paper",
+      "url": "https://arxiv.org/abs/2612.28415",
+      "source": "Eadie et al., arXiv preprint",
+      "publishedDate": "2026-12-17",
+      "estimatedMinutes": null,
+      "summary": "The authors present open-source Python simulations and reconstruction for optical Fourier ptychography, including polarization-sensitive imaging, and test the approach on biological samples.",
+      "whyItMatters": "The preprint combines physics-informed computation with microscopy and illustrates how simulation can reveal measurement limitations; it has not been verified here as peer reviewed.",
+      "connection": "Builds on the ideas of wave phase, diffraction and computational image reconstruction in a light-microscopy setting distinct from electron ptychography.",
+      "tags": [
+        "optical microscopy",
+        "ptychography",
+        "Python",
+        "simulation",
+        "preprint"
+      ]
+    }
+  ]
+}
