@@ -1,60 +1,77 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "resources": [
     {
-      "id": "https://doi.org/10.1038/s41467-026-79705-0",
-      "title": "Interfacial line defects as kinetic modulators of chemically driven phase transformations",
+      "id": "https://doi.org/10.1038/s41467-026-79539-w",
+      "title": "Deep learning enables high-fidelity 3D valency reconstruction of nanomaterials from sparse STEM-EELS tomography data",
       "category": "research_paper",
-      "url": "https://www.nature.com/articles/s41467-026-79705-0",
-      "source": "Nature Communications",
-      "publishedDate": "2026-12-02",
+      "url": "https://www.nature.com/articles/s41467-026-79539-w",
+      "source": "Feng et al., Nature Communications",
+      "publishedDate": "2026-12-10",
       "estimatedMinutes": null,
-      "summary": "Can defects at a metal-oxide interface influence oxidation? Researchers used in situ electron microscopy to study how line defects move and direct mass transport as nickel oxidizes.",
-      "whyItMatters": "The experiments identify interfacial defects as active participants in oxide growth, offering a mechanistic basis for future corrosion-resistant materials.",
-      "connection": "Connects dislocations and diffusion to atomic-scale microscopy and corrosion, with possible relevance to industrial coatings.",
+      "summary": "Can a three-dimensional map of oxidation states be reconstructed from only three STEM-EELS images? The authors use conditional generative models to infer missing information and compare results with reconstructions from 21 images.",
+      "whyItMatters": "Fewer views could shorten acquisition and reduce exposure, but the inferred structure depends on the model and needs validation; comparison to 21 views is not direct ground truth.",
+      "connection": "Connects electron detectors, beam damage, 3D reconstruction and the distinction between experimental measurements and AI-inferred image features.",
       "tags": [
-        "dislocations",
-        "in situ TEM",
-        "oxidation",
-        "interfaces"
+        "STEM",
+        "EELS",
+        "AI",
+        "tomography"
       ]
     },
     {
-      "id": "https://doi.org/10.1038/s41524-026-01956-8",
-      "title": "phaser: a unified and extensible framework for fast electron ptychography",
+      "id": "https://doi.org/10.1021/jacs.6c16846",
+      "title": "In Situ STEM Imaging of Colloidal Crystals Based on Programmable Atom Equivalents",
       "category": "research_paper",
-      "url": "https://www.nature.com/articles/s41524-026-01956-8",
-      "source": "Gilgenbach, Zhu and LeBeau, npj Computational Materials",
-      "publishedDate": "2026-01-17",
+      "url": "https://doi.org/10.1021/jacs.6c16846",
+      "source": "Raj et al., Journal of the American Chemical Society",
+      "publishedDate": "2026-12-09",
       "estimatedMinutes": null,
-      "summary": "How can researchers make electron-ptychography reconstruction more accessible? The authors present phaser, an open-source Python framework supporting multiple reconstruction methods and computational backends.",
-      "whyItMatters": "The package provides notebook, command-line and web interfaces and was evaluated on experimental datasets; its benchmarks depend on the chosen hardware and data.",
-      "connection": "A practical example of how Python and computational reconstruction connect 4D-STEM diffraction data to electron-ptychography images.",
+      "summary": "Researchers used liquid-phase STEM to observe DNA-coated gold nanoparticles assemble into colloidal crystals, while also tracking electron-beam-induced damage.",
+      "whyItMatters": "The work directly observes crystal nucleation and growth in liquid and highlights how the beam can alter the process under observation.",
+      "connection": "Links crystal growth, nanoscale self-assembly and in situ microscopy to the challenge of interpreting beam-sensitive experiments.",
       "tags": [
-        "Python",
-        "ptychography",
-        "4D-STEM",
-        "open source"
+        "in situ STEM",
+        "nanoparticles",
+        "crystal growth",
+        "beam damage"
       ]
     },
     {
-      "id": "https://arxiv.org/abs/2612.28415",
-      "title": "Optimising isotropic and polarisation Fourier ptychography microscopy through open-source simulation and physics-informed deep learning",
-      "category": "research_paper",
-      "url": "https://arxiv.org/abs/2612.28415",
-      "source": "Eadie et al., arXiv preprint",
-      "publishedDate": "2026-12-17",
-      "estimatedMinutes": null,
-      "summary": "The authors present open-source Python simulations and reconstruction for optical Fourier ptychography, including polarization-sensitive imaging, and test the approach on biological samples.",
-      "whyItMatters": "The preprint combines physics-informed computation with microscopy and illustrates how simulation can reveal measurement limitations; it has not been verified here as peer reviewed.",
-      "connection": "Builds on the ideas of wave phase, diffraction and computational image reconstruction in a light-microscopy setting distinct from electron ptychography.",
+      "id": "https://news.cornell.edu/stories/2026/12/oxide-fragments-weaken-impact-bonded-metal-can-also-strengthen-it",
+      "title": "Oxide fragments that weaken impact-bonded metal can also strengthen it",
+      "category": "scientific_news",
+      "url": "https://news.cornell.edu/stories/2026/12/oxide-fragments-weaken-impact-bonded-metal-can-also-strengthen-it",
+      "source": "Cornell Chronicle",
+      "publishedDate": "2026-12-09",
+      "estimatedMinutes": 5,
+      "summary": "Researchers heat-treated impact-bonded aluminum so oxide fragments at the interface became crystalline, then used microscopy and micromechanical tests to investigate the bond.",
+      "whyItMatters": "The laboratory work suggests a way to improve bonds in cold-spray manufacturing, though further validation is needed for other materials and industrial processes.",
+      "connection": "Connects heat treatment, interfaces, mechanical testing and electron microscopy to manufacturing applications.",
       "tags": [
-        "optical microscopy",
-        "ptychography",
-        "Python",
-        "simulation",
-        "preprint"
+        "aluminum",
+        "heat treatment",
+        "mechanical properties",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1038/s41467-026-70625-7",
+      "title": "Optical imaging of the intrinsic adsorption kinetics in single zeolite nanoparticles",
+      "category": "research_paper",
+      "url": "https://www.nature.com/articles/s41467-026-70625-7",
+      "source": "Yi et al., Nature Communications",
+      "publishedDate": "2026-03-11",
+      "estimatedMinutes": null,
+      "summary": "Researchers used optical imaging to study adsorption and desorption of light olefins on individual ZSM-5 nanoparticles, separating particle-scale behavior from bulk transport effects.",
+      "whyItMatters": "For the molecules studied, confinement affected the relative adsorption kinetics; the method provides another way to study porous materials beyond ensemble measurements.",
+      "connection": "A directly relevant earlier study connecting ZSM-5 channels, confinement and sorption dynamics to single-particle characterization.",
+      "tags": [
+        "ZSM-5",
+        "adsorption",
+        "porous materials",
+        "optical microscopy"
       ]
     }
   ]
