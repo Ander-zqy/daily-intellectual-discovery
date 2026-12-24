@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-24",
+  "resources": [
+    {
+      "id": "https://doi.org/10.1021/jacs.6c20946",
+      "title": "Unveiling the Complex Structure of NU-88: A Crystalline Zeolite Framework with Several Modes of Intrinsic Structural Disorder",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1021/jacs.6c20946",
+      "source": "Journal of the American Chemical Society",
+      "publishedDate": null,
+      "estimatedMinutes": null,
+      "summary": "How is the disordered NU-88 zeolite framework arranged? Researchers propose a structural model using aberration-corrected STEM images and structural simulations.",
+      "whyItMatters": "The proposed model offers a way to interpret framework disorder that complicates conventional structure determination.",
+      "connection": "Connects atomic imaging and crystallography with the pore structures studied in ZSM-5.",
+      "tags": [
+        "STEM",
+        "zeolites",
+        "crystallography",
+        "structural disorder"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1093/jmicro/dfag024",
+      "title": "A strategy for dose-efficient atomic-resolution OBF-STEM imaging of zeolites",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1093/jmicro/dfag024",
+      "source": "Ooe et al., Microscopy",
+      "publishedDate": "2026-04-29",
+      "estimatedMinutes": null,
+      "summary": "How can beam-sensitive zeolites be imaged at atomic resolution with less electron exposure? The authors study convergence angle, sampling and dose, then demonstrate optimum bright-field STEM on ZSM-5.",
+      "whyItMatters": "The work offers experimentally demonstrated guidance for balancing image quality and electron dose; it appeared in the December 2026 journal issue after April online publication.",
+      "connection": "Builds on questions about signal-to-noise ratio, beam damage, detectors and imaging ZSM-5.",
+      "tags": [
+        "OBF-STEM",
+        "ZSM-5",
+        "electron dose",
+        "signal-to-noise ratio"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1002/adma.75575",
+      "title": "Nanoscale Thermal Imaging of Dislocation-Mediated Heat Transport",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1002/adma.75575",
+      "source": "Mao et al., Advanced Materials",
+      "publishedDate": "2026-11-03",
+      "estimatedMinutes": null,
+      "summary": "How do dislocations affect heat flow at the nanoscale? The researchers combine operando STEM-EELS thermometry, imaging and simulations to study dislocations in strontium titanate.",
+      "whyItMatters": "Their results indicate that dislocation cores can act as local thermal bottlenecks, connecting atomic defects to heat transport.",
+      "connection": "Bridges dislocations, electron microscopy and the heat-transfer concepts encountered in materials engineering.",
+      "tags": [
+        "dislocations",
+        "STEM-EELS",
+        "heat transport",
+        "thermal imaging"
+      ]
+    },
+    {
+      "id": "https://news.mit.edu/2026/gang-chen-delivers-dresselhaus-lecture-thermal-materials-1217",
+      "title": "Gang Chen delivers 2026 Dresselhaus Lecture on thermal materials research",
+      "category": "scientific_news",
+      "url": "https://news.mit.edu/2026/gang-chen-delivers-dresselhaus-lecture-thermal-materials-1217",
+      "source": "Amanda Stoll DiCristofaro, MIT News",
+      "publishedDate": "2026-12-17",
+      "estimatedMinutes": 6,
+      "summary": "This lecture report surveys Gang Chen's work on nanoscale heat transport, thermoelectrics and phonons, and links to a recording of the lecture.",
+      "whyItMatters": "It shows how structuring materials can influence heat and electron transport, and frames these results within a longer research journey.",
+      "connection": "A readable bridge from heat transfer to nanomaterials, energy conversion and interdisciplinary research.",
+      "tags": [
+        "heat transfer",
+        "phonons",
+        "thermoelectrics",
+        "nanomaterials"
+      ]
+    }
+  ]
+}
