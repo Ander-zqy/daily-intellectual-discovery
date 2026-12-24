@@ -12,19 +12,19 @@ Research, technology and ideas worth exploring — from the atomic scale to the 
 
 ## THE LATEST ISSUE
 
-### [December 23, 2026 →](discoveries/2026-12-23.md)
+### [December 24, 2026 →](discoveries/2026-12-24.md)
 
-**MICROSCOPY & AI** — [Reconstructing valence in 3D from sparse measurements](https://www.nature.com/articles/s41467-026-79539-w)  
-A model estimates missing STEM–EELS views.
+**CRYSTALLOGRAPHY** — [A closer look at the NU-88 zeolite framework](https://doi.org/10.1021/jacs.6c20946)  
+Atomic imaging helps researchers propose a model of structural disorder.
 
-**IN SITU STEM** — [Watching colloidal crystals assemble](https://doi.org/10.1021/jacs.6c16846)  
-Liquid-cell imaging captures growth and beam damage.
+**MICROSCOPY** — [Imaging ZSM-5 with a lower electron dose](https://doi.org/10.1093/jmicro/dfag024)  
+An OBF-STEM strategy balances sampling, optics and dose.
 
-**MANUFACTURING** — [When oxide fragments strengthen a bond](https://news.cornell.edu/stories/2026/12/oxide-fragments-weaken-impact-bonded-metal-can-also-strengthen-it)  
-Heat treatment changes an aluminum interface.
+**MATERIALS & HEAT** — [How dislocations affect heat flow](https://doi.org/10.1002/adma.75575)  
+Nanoscale thermometry connects atomic defects with thermal transport.
 
-**POROUS MATERIALS** — [Watching adsorption in individual ZSM-5 particles](https://www.nature.com/articles/s41467-026-70625-7)  
-A single-particle approach explores confinement and molecular uptake.
+**IDEAS** — [Gang Chen on thermal materials](https://news.mit.edu/2026/gang-chen-delivers-dresselhaus-lecture-thermal-materials-1217)  
+A lecture explores phonons, nanomaterials and thermoelectrics.
 
 ---
 
