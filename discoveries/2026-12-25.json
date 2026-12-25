@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "resources": [
+    {
+      "id": "https://doi.org/10.1038/s41467-026-81315-9",
+      "title": "A nanographene-like hydrogen-bonded organic framework for direct atomic visualization of molecular adsorption",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1038/s41467-026-81315-9",
+      "source": "Hu et al., Nature Communications",
+      "publishedDate": "2026-12-23",
+      "estimatedMinutes": null,
+      "summary": "How can adsorption inside a beam-sensitive organic framework be imaged? Researchers designed a stable hydrogen-bonded framework and used low-dose iDPC-STEM to visualize its structure and confined iodine guests.",
+      "whyItMatters": "The work offers direct near-atomic evidence of host–guest interactions in porous organic materials; the accepted article is an early version.",
+      "connection": "Extends ZSM-5 and iDPC-STEM interests to adsorption in a different class of porous materials.",
+      "tags": [
+        "iDPC-STEM",
+        "porous materials",
+        "adsorption",
+        "beam damage"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1038/s41565-026-02334-7",
+      "title": "Atomically resolved light emission from gated monolayer semiconductors",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1038/s41565-026-02334-7",
+      "source": "Ilyas et al., Nature Nanotechnology",
+      "publishedDate": "2026-12-14",
+      "estimatedMinutes": null,
+      "summary": "How do individual defects influence light emission from atomically thin semiconductors? Gate-tunable scanning tunnelling microscopy-induced luminescence connects individual defect locations with optical signals.",
+      "whyItMatters": "In the studied materials, charged selenium vacancies suppressed local excitonic light emission, helping researchers distinguish defects by their optical effects.",
+      "connection": "Shows how atomic-scale characterization links structure, electronic defects and functional properties in two-dimensional materials.",
+      "tags": [
+        "scanning tunnelling microscopy",
+        "2D semiconductors",
+        "point defects",
+        "luminescence"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1038/s44306-026-00165-9",
+      "title": "Electrical imaging of buried pinning landscapes using magnetic vortex cores",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1038/s44306-026-00165-9",
+      "source": "Mitchell, Brown and Xiao, npj Spintronics",
+      "publishedDate": "2026-12-22",
+      "estimatedMinutes": null,
+      "summary": "How can disorder inside a buried device layer be mapped? Researchers move a magnetic vortex within a tunnel junction and read its position electrically to reconstruct local pinning landscapes.",
+      "whyItMatters": "The method probes defect-related pinning inside a multilayer device, with engineered defects providing a comparison for the resulting maps.",
+      "connection": "Introduces a complementary characterization technique linking grain boundaries, nanoscale structure and device performance.",
+      "tags": [
+        "magnetic materials",
+        "grain boundaries",
+        "spintronics",
+        "nanoscale imaging"
+      ]
+    }
+  ]
+}
