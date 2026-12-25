@@ -1,77 +1,59 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "resources": [
     {
-      "id": "https://doi.org/10.1021/jacs.6c20946",
-      "title": "Unveiling the Complex Structure of NU-88: A Crystalline Zeolite Framework with Several Modes of Intrinsic Structural Disorder",
+      "id": "https://doi.org/10.1038/s41467-026-81315-9",
+      "title": "A nanographene-like hydrogen-bonded organic framework for direct atomic visualization of molecular adsorption",
       "category": "research_paper",
-      "url": "https://doi.org/10.1021/jacs.6c20946",
-      "source": "Journal of the American Chemical Society",
-      "publishedDate": null,
+      "url": "https://doi.org/10.1038/s41467-026-81315-9",
+      "source": "Hu et al., Nature Communications",
+      "publishedDate": "2026-12-23",
       "estimatedMinutes": null,
-      "summary": "How is the disordered NU-88 zeolite framework arranged? Researchers propose a structural model using aberration-corrected STEM images and structural simulations.",
-      "whyItMatters": "The proposed model offers a way to interpret framework disorder that complicates conventional structure determination.",
-      "connection": "Connects atomic imaging and crystallography with the pore structures studied in ZSM-5.",
+      "summary": "How can adsorption inside a beam-sensitive organic framework be imaged? Researchers designed a stable hydrogen-bonded framework and used low-dose iDPC-STEM to visualize its structure and confined iodine guests.",
+      "whyItMatters": "The work offers direct near-atomic evidence of host–guest interactions in porous organic materials; the accepted article is an early version.",
+      "connection": "Extends ZSM-5 and iDPC-STEM interests to adsorption in a different class of porous materials.",
       "tags": [
-        "STEM",
-        "zeolites",
-        "crystallography",
-        "structural disorder"
+        "iDPC-STEM",
+        "porous materials",
+        "adsorption",
+        "beam damage"
       ]
     },
     {
-      "id": "https://doi.org/10.1093/jmicro/dfag024",
-      "title": "A strategy for dose-efficient atomic-resolution OBF-STEM imaging of zeolites",
+      "id": "https://doi.org/10.1038/s41565-026-02334-7",
+      "title": "Atomically resolved light emission from gated monolayer semiconductors",
       "category": "research_paper",
-      "url": "https://doi.org/10.1093/jmicro/dfag024",
-      "source": "Ooe et al., Microscopy",
-      "publishedDate": "2026-04-29",
+      "url": "https://doi.org/10.1038/s41565-026-02334-7",
+      "source": "Ilyas et al., Nature Nanotechnology",
+      "publishedDate": "2026-12-14",
       "estimatedMinutes": null,
-      "summary": "How can beam-sensitive zeolites be imaged at atomic resolution with less electron exposure? The authors study convergence angle, sampling and dose, then demonstrate optimum bright-field STEM on ZSM-5.",
-      "whyItMatters": "The work offers experimentally demonstrated guidance for balancing image quality and electron dose; it appeared in the December 2026 journal issue after April online publication.",
-      "connection": "Builds on questions about signal-to-noise ratio, beam damage, detectors and imaging ZSM-5.",
+      "summary": "How do individual defects influence light emission from atomically thin semiconductors? Gate-tunable scanning tunnelling microscopy-induced luminescence connects individual defect locations with optical signals.",
+      "whyItMatters": "In the studied materials, charged selenium vacancies suppressed local excitonic light emission, helping researchers distinguish defects by their optical effects.",
+      "connection": "Shows how atomic-scale characterization links structure, electronic defects and functional properties in two-dimensional materials.",
       "tags": [
-        "OBF-STEM",
-        "ZSM-5",
-        "electron dose",
-        "signal-to-noise ratio"
+        "scanning tunnelling microscopy",
+        "2D semiconductors",
+        "point defects",
+        "luminescence"
       ]
     },
     {
-      "id": "https://doi.org/10.1002/adma.75575",
-      "title": "Nanoscale Thermal Imaging of Dislocation-Mediated Heat Transport",
+      "id": "https://doi.org/10.1038/s44306-026-00165-9",
+      "title": "Electrical imaging of buried pinning landscapes using magnetic vortex cores",
       "category": "research_paper",
-      "url": "https://doi.org/10.1002/adma.75575",
-      "source": "Mao et al., Advanced Materials",
-      "publishedDate": "2026-11-03",
+      "url": "https://doi.org/10.1038/s44306-026-00165-9",
+      "source": "Mitchell, Brown and Xiao, npj Spintronics",
+      "publishedDate": "2026-12-22",
       "estimatedMinutes": null,
-      "summary": "How do dislocations affect heat flow at the nanoscale? The researchers combine operando STEM-EELS thermometry, imaging and simulations to study dislocations in strontium titanate.",
-      "whyItMatters": "Their results indicate that dislocation cores can act as local thermal bottlenecks, connecting atomic defects to heat transport.",
-      "connection": "Bridges dislocations, electron microscopy and the heat-transfer concepts encountered in materials engineering.",
+      "summary": "How can disorder inside a buried device layer be mapped? Researchers move a magnetic vortex within a tunnel junction and read its position electrically to reconstruct local pinning landscapes.",
+      "whyItMatters": "The method probes defect-related pinning inside a multilayer device, with engineered defects providing a comparison for the resulting maps.",
+      "connection": "Introduces a complementary characterization technique linking grain boundaries, nanoscale structure and device performance.",
       "tags": [
-        "dislocations",
-        "STEM-EELS",
-        "heat transport",
-        "thermal imaging"
-      ]
-    },
-    {
-      "id": "https://news.mit.edu/2026/gang-chen-delivers-dresselhaus-lecture-thermal-materials-1217",
-      "title": "Gang Chen delivers 2026 Dresselhaus Lecture on thermal materials research",
-      "category": "scientific_news",
-      "url": "https://news.mit.edu/2026/gang-chen-delivers-dresselhaus-lecture-thermal-materials-1217",
-      "source": "Amanda Stoll DiCristofaro, MIT News",
-      "publishedDate": "2026-12-17",
-      "estimatedMinutes": 6,
-      "summary": "This lecture report surveys Gang Chen's work on nanoscale heat transport, thermoelectrics and phonons, and links to a recording of the lecture.",
-      "whyItMatters": "It shows how structuring materials can influence heat and electron transport, and frames these results within a longer research journey.",
-      "connection": "A readable bridge from heat transfer to nanomaterials, energy conversion and interdisciplinary research.",
-      "tags": [
-        "heat transfer",
-        "phonons",
-        "thermoelectrics",
-        "nanomaterials"
+        "magnetic materials",
+        "grain boundaries",
+        "spintronics",
+        "nanoscale imaging"
       ]
     }
   ]
