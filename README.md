@@ -12,16 +12,16 @@ Research, technology and ideas worth exploring — from the atomic scale to the 
 
 ## THE LATEST ISSUE
 
-### [December 25, 2026 →](discoveries/2026-12-25.md)
+### [December 26, 2026 →](discoveries/2026-12-26.md)
 
-**POROUS MATERIALS** — [Seeing adsorption inside an organic framework](https://doi.org/10.1038/s41467-026-81315-9)  
-Low-dose iDPC-STEM reveals iodine within channels.
+**CRYSTALLOGRAPHY & AI** — [A copilot for powder diffraction](https://doi.org/10.1038/s41467-026-81391-x)  
+Language models and specialist software work together on crystal structures.
 
-**ATOMIC IMAGING** — [How a defect changes light emission](https://doi.org/10.1038/s41565-026-02334-7)  
-Scanning tunnelling luminescence connects structure and optical response.
+**MATERIALS & MANUFACTURING** — [How solidification shapes aluminum alloys](https://news.engin.umich.edu/2026/12/solidification-speed-shapes-aluminum-alloy-microstructures/)  
+Atomistic simulations trace how silicon becomes unevenly distributed.
 
-**CHARACTERIZATION** — [Mapping hidden disorder with a magnetic vortex](https://doi.org/10.1038/s44306-026-00165-9)  
-Electrical measurements trace pinning inside a device.
+**IN SITU TEM** — [Watching antimony nanoparticles crystallize](https://doi.org/10.1016/j.apsusc.2026.167946)  
+Particle size helps determine how a crystal forms.
 
 ---
 
