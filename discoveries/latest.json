@@ -1,59 +1,59 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "resources": [
     {
-      "id": "https://doi.org/10.1038/s41467-026-81391-x",
-      "title": "LLMs as crystallographic copilots and autonomous agents: augmentation and agentic crystallography",
+      "id": "https://doi.org/10.1038/s41529-026-00933-2",
+      "title": "Revealing the effect of microstructure on the early-stage crack propagation in hydrogen-exposed X65 pipeline steel",
       "category": "research_paper",
-      "url": "https://doi.org/10.1038/s41467-026-81391-x",
-      "source": "Kwan and Runčevski, Nature Communications",
-      "publishedDate": "2026-12-23",
+      "url": "https://doi.org/10.1038/s41529-026-00933-2",
+      "source": "npj Materials Degradation",
+      "publishedDate": "2026-12-22",
       "estimatedMinutes": null,
-      "summary": "Can large language models help solve crystal structures from powder diffraction? The authors combine model-guided reasoning with established crystallographic software and demonstrate a structure determination.",
-      "whyItMatters": "The study identifies numerical failure modes in language models and uses specialist tools for calculations; the open-access accepted article is an early version.",
-      "connection": "Connects powder X-ray diffraction, phase indexing and AI research tools to the interpretation skills developed in crystallography.",
+      "summary": "How do hydrogen exposure and microstructure affect crack growth in pipeline steel? The researchers combined tensile and fatigue-crack-growth tests with microstructural analysis in a saline environment.",
+      "whyItMatters": "Cracks encountered lower resistance in ferrite, while lamellar pearlite acted as an intermittent barrier, illustrating how environment and microstructure influence failure.",
+      "connection": "Connects fatigue crack propagation, ferrite–pearlite microstructures and hydrogen embrittlement to an industrial steel application.",
       "tags": [
-        "crystallography",
-        "powder diffraction",
-        "artificial intelligence",
-        "research tools"
+        "fatigue",
+        "crack propagation",
+        "steel",
+        "hydrogen embrittlement"
       ]
     },
     {
-      "id": "https://news.engin.umich.edu/2026/12/solidification-speed-shapes-aluminum-alloy-microstructures/",
-      "title": "Solidification speed shapes aluminum alloy microstructures",
-      "category": "scientific_news",
-      "url": "https://news.engin.umich.edu/2026/12/solidification-speed-shapes-aluminum-alloy-microstructures/",
-      "source": "Patricia DeLacey, Michigan Engineering News",
-      "publishedDate": "2026-12-23",
-      "estimatedMinutes": 6,
-      "summary": "Michigan and Ford researchers simulated rapid solidification in aluminum–silicon alloys and found that intermediate interface speeds created the most uneven silicon distribution at the nanoscale.",
-      "whyItMatters": "Such chemical patterns could influence later precipitation and alloy properties; the simulations used uniform temperatures and do not yet capture industrial thermal gradients.",
-      "connection": "Links computational materials science, heat treatment and mechanical properties to manufacturing.",
+      "id": "https://doi.org/10.1038/s41467-026-80311-3",
+      "title": "Compliant-boundary-enabled fatigue-resistant flexible metal film conductors",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1038/s41467-026-80311-3",
+      "source": "Nature Communications",
+      "publishedDate": "2026-12-13",
+      "estimatedMinutes": null,
+      "summary": "How can a thin metal conductor resist repeated deformation? The authors developed a silver/silver–molybdenum bilayer whose compliant boundary accommodates deformation while its surface layer suppresses crack initiation.",
+      "whyItMatters": "The experimentally tested design improved fatigue resistance across the reported strain range; the open-access accepted article is an early version.",
+      "connection": "Relates crack initiation, dislocations and material interfaces to flexible electronics.",
       "tags": [
-        "aluminum alloys",
-        "solidification",
-        "atomistic simulation",
-        "manufacturing"
+        "fatigue",
+        "thin films",
+        "dislocations",
+        "flexible electronics"
       ]
     },
     {
-      "id": "https://doi.org/10.1016/j.apsusc.2026.167946",
-      "title": "Size-dependent surface–bulk competition during crystallization of Sb nanoparticles revealed by in situ ETEM",
+      "id": "https://doi.org/10.1093/jmicro/dfag025",
+      "title": "Dynamic scan shaping: overcoming coil hysteresis for high-speed STEM",
       "category": "research_paper",
-      "url": "https://doi.org/10.1016/j.apsusc.2026.167946",
-      "source": "Cao et al., Applied Surface Science",
-      "publishedDate": null,
+      "url": "https://doi.org/10.1093/jmicro/dfag025",
+      "source": "Peters, Moldovan and Jones, Microscopy",
+      "publishedDate": "2026-05-12",
       "estimatedMinutes": null,
-      "summary": "How does particle size affect crystallization? Using in situ environmental TEM, the authors observed amorphous antimony nanoparticles of different sizes crystallizing on a substrate.",
-      "whyItMatters": "The observations connect particle size with nucleation and the competition between surface and bulk energetics; the journal issue is dated December 15, 2026.",
-      "connection": "Offers a concrete way to connect atomic-scale microscopy, nanomaterials and crystallization thermodynamics.",
+      "summary": "How can STEM image faster when scanning coils respond imperfectly? The authors use predictive scan shaping with a conventional scanning system and demonstrate faster fully sampled imaging.",
+      "whyItMatters": "Faster imaging can help capture dynamic events and reduce time-dependent distortions; this earlier online paper appeared in the December 2026 journal issue.",
+      "connection": "Builds on questions about scan speed, specimen drift and in situ electron microscopy.",
       "tags": [
-        "in situ TEM",
-        "nanoparticles",
-        "crystallization",
-        "surface energy"
+        "STEM",
+        "scan distortion",
+        "in situ microscopy",
+        "instrumentation"
       ]
     }
   ]
