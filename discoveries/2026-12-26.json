@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "resources": [
+    {
+      "id": "https://doi.org/10.1038/s41467-026-81391-x",
+      "title": "LLMs as crystallographic copilots and autonomous agents: augmentation and agentic crystallography",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1038/s41467-026-81391-x",
+      "source": "Kwan and Runčevski, Nature Communications",
+      "publishedDate": "2026-12-23",
+      "estimatedMinutes": null,
+      "summary": "Can large language models help solve crystal structures from powder diffraction? The authors combine model-guided reasoning with established crystallographic software and demonstrate a structure determination.",
+      "whyItMatters": "The study identifies numerical failure modes in language models and uses specialist tools for calculations; the open-access accepted article is an early version.",
+      "connection": "Connects powder X-ray diffraction, phase indexing and AI research tools to the interpretation skills developed in crystallography.",
+      "tags": [
+        "crystallography",
+        "powder diffraction",
+        "artificial intelligence",
+        "research tools"
+      ]
+    },
+    {
+      "id": "https://news.engin.umich.edu/2026/12/solidification-speed-shapes-aluminum-alloy-microstructures/",
+      "title": "Solidification speed shapes aluminum alloy microstructures",
+      "category": "scientific_news",
+      "url": "https://news.engin.umich.edu/2026/12/solidification-speed-shapes-aluminum-alloy-microstructures/",
+      "source": "Patricia DeLacey, Michigan Engineering News",
+      "publishedDate": "2026-12-23",
+      "estimatedMinutes": 6,
+      "summary": "Michigan and Ford researchers simulated rapid solidification in aluminum–silicon alloys and found that intermediate interface speeds created the most uneven silicon distribution at the nanoscale.",
+      "whyItMatters": "Such chemical patterns could influence later precipitation and alloy properties; the simulations used uniform temperatures and do not yet capture industrial thermal gradients.",
+      "connection": "Links computational materials science, heat treatment and mechanical properties to manufacturing.",
+      "tags": [
+        "aluminum alloys",
+        "solidification",
+        "atomistic simulation",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1016/j.apsusc.2026.167946",
+      "title": "Size-dependent surface–bulk competition during crystallization of Sb nanoparticles revealed by in situ ETEM",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1016/j.apsusc.2026.167946",
+      "source": "Cao et al., Applied Surface Science",
+      "publishedDate": null,
+      "estimatedMinutes": null,
+      "summary": "How does particle size affect crystallization? Using in situ environmental TEM, the authors observed amorphous antimony nanoparticles of different sizes crystallizing on a substrate.",
+      "whyItMatters": "The observations connect particle size with nucleation and the competition between surface and bulk energetics; the journal issue is dated December 15, 2026.",
+      "connection": "Offers a concrete way to connect atomic-scale microscopy, nanomaterials and crystallization thermodynamics.",
+      "tags": [
+        "in situ TEM",
+        "nanoparticles",
+        "crystallization",
+        "surface energy"
+      ]
+    }
+  ]
+}
