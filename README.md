@@ -12,16 +12,16 @@ Research, technology and ideas worth exploring — from the atomic scale to the 
 
 ## THE LATEST ISSUE
 
-### [December 26, 2026 →](discoveries/2026-12-26.md)
+### [December 27, 2026 →](discoveries/2026-12-27.md)
 
-**CRYSTALLOGRAPHY & AI** — [A copilot for powder diffraction](https://doi.org/10.1038/s41467-026-81391-x)  
-Language models and specialist software work together on crystal structures.
+**FATIGUE & STEEL** — [Following cracks through pipeline steel](https://doi.org/10.1038/s41529-026-00933-2)  
+Hydrogen exposure and microstructure influence crack growth.
 
-**MATERIALS & MANUFACTURING** — [How solidification shapes aluminum alloys](https://news.engin.umich.edu/2026/12/solidification-speed-shapes-aluminum-alloy-microstructures/)  
-Atomistic simulations trace how silicon becomes unevenly distributed.
+**FLEXIBLE MATERIALS** — [A boundary that helps metal films resist fatigue](https://doi.org/10.1038/s41467-026-80311-3)  
+A bilayer design addresses repeated deformation.
 
-**IN SITU TEM** — [Watching antimony nanoparticles crystallize](https://doi.org/10.1016/j.apsusc.2026.167946)  
-Particle size helps determine how a crystal forms.
+**STEM METHODS** — [A smarter scan for faster imaging](https://doi.org/10.1093/jmicro/dfag025)  
+Predictive scan shaping addresses coil hysteresis.
 
 ---
 
