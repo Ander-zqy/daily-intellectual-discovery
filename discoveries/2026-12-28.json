@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "resources": [
+    {
+      "id": "https://doi.org/10.1016/j.jmst.2026.03.025",
+      "title": "Cracking and fine grain area formation in a bimodal titanium alloy under very high cycle fatigue loading",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1016/j.jmst.2026.03.025",
+      "source": "Liu et al., Journal of Materials Science & Technology",
+      "publishedDate": "2026-12-02",
+      "estimatedMinutes": null,
+      "summary": "How do cracks and fine-grained regions form under very high-cycle fatigue? The researchers combine microstructural characterization with aberration-corrected STEM to study a titanium alloy across length scales.",
+      "whyItMatters": "The study links grain rotation, dislocations and local grain refinement to fatigue-related cracking; the journal lists an online date of December 2 and a December 1 issue date.",
+      "connection": "Connects recent fatigue and crack questions with atomic-scale characterization and mechanical behavior.",
+      "tags": [
+        "fatigue",
+        "titanium alloys",
+        "STEM",
+        "dislocations"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1038/s41467-026-79757-2",
+      "title": "Tip-sample junction states govern atomic-resolution contrast formation in conductive AFM of graphite",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1038/s41467-026-79757-2",
+      "source": "Nature Communications",
+      "publishedDate": "2026-12-12",
+      "estimatedMinutes": null,
+      "summary": "What determines atomic-resolution image contrast in conductive atomic force microscopy? Experiments on graphite show that the microscopic tip–sample junction changes the measured current and contrast.",
+      "whyItMatters": "The study illustrates why an atomic-resolution image must be interpreted with the measurement process in mind, not solely as a direct picture of structure.",
+      "connection": "Provides a complementary perspective on contrast formation and instrumentation alongside electron microscopy.",
+      "tags": [
+        "atomic force microscopy",
+        "image contrast",
+        "graphite",
+        "characterization"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1126/sciadv.aee1951",
+      "title": "Super-resolution optical near-field electron microscopy for biology and materials science",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1126/sciadv.aee1951",
+      "source": "Zykov et al., Science Advances",
+      "publishedDate": "2026-12-02",
+      "estimatedMinutes": null,
+      "summary": "Can nanoscale optical signals be imaged without directly irradiating the sample with an electron beam? The authors use optical near-field electron microscopy to study metal nanostructures, bacteria in liquid and copper electrodeposition.",
+      "whyItMatters": "The demonstrated platform combines optical excitation and electron-based imaging to investigate interfaces in vacuum and liquid; molecular-resolution biological imaging remains a future aim.",
+      "connection": "Introduces an unconventional imaging method that connects microscopy, beam sensitivity and electrochemical materials processes.",
+      "tags": [
+        "electron microscopy",
+        "optical near field",
+        "electrodeposition",
+        "nanomaterials"
+      ]
+    }
+  ]
+}
