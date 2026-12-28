@@ -12,16 +12,16 @@ Research, technology and ideas worth exploring — from the atomic scale to the 
 
 ## THE LATEST ISSUE
 
-### [December 27, 2026 →](discoveries/2026-12-27.md)
+### [December 28, 2026 →](discoveries/2026-12-28.md)
 
-**FATIGUE & STEEL** — [Following cracks through pipeline steel](https://doi.org/10.1038/s41529-026-00933-2)  
-Hydrogen exposure and microstructure influence crack growth.
+**FATIGUE & STEM** — [Tracking cracks in a titanium alloy](https://doi.org/10.1016/j.jmst.2026.03.025)  
+Microscopy connects dislocations and grain refinement to cyclic failure.
 
-**FLEXIBLE MATERIALS** — [A boundary that helps metal films resist fatigue](https://doi.org/10.1038/s41467-026-80311-3)  
-A bilayer design addresses repeated deformation.
+**ATOMIC IMAGING** — [What shapes contrast in conductive AFM?](https://doi.org/10.1038/s41467-026-79757-2)  
+The tip–sample junction changes what a graphite image reveals.
 
-**STEM METHODS** — [A smarter scan for faster imaging](https://doi.org/10.1093/jmicro/dfag025)  
-Predictive scan shaping addresses coil hysteresis.
+**NEW METHODS** — [Using light and electrons to see interfaces](https://doi.org/10.1126/sciadv.aee1951)  
+Near-field imaging follows nanostructures and electrodeposition.
 
 ---
 
