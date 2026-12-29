@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "resources": [
+    {
+      "id": "https://doi.org/10.1038/s44172-026-00840-z",
+      "title": "Native-state correlative light–electron microscopy of uncoated natural snow crystals",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1038/s44172-026-00840-z",
+      "source": "Fujiwara et al., Communications Engineering",
+      "publishedDate": "2026-12-21",
+      "estimatedMinutes": null,
+      "summary": "How can delicate snow crystals be studied without coating them? The researchers combined aligned optical microscopy and low-temperature scanning electron microscopy to observe individual crystals and their changing structures.",
+      "whyItMatters": "The method reveals surface and internal features while avoiding conductive coatings that could alter delicate samples.",
+      "connection": "Connects crystal growth, specimen preparation and correlative microscopy through a familiar natural material.",
+      "tags": [
+        "crystallography",
+        "scanning electron microscopy",
+        "cryo-microscopy",
+        "crystal growth"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1038/s41563-026-02849-3",
+      "title": "Crystalline dielectrics at wafer scale",
+      "category": "scientific_news",
+      "url": "https://doi.org/10.1038/s41563-026-02849-3",
+      "source": "Wei Fan, Nature Materials",
+      "publishedDate": "2026-12-24",
+      "estimatedMinutes": null,
+      "summary": "This News & Views article discusses research using wafer-scale single-crystal anatase titanium dioxide dielectric films with both n-type and p-type two-dimensional semiconductors.",
+      "whyItMatters": "It highlights how crystal quality and interface engineering can affect the integration of atomically thin semiconductors into complementary circuits.",
+      "connection": "Links materials characterization and crystalline interfaces to a potential semiconductor-manufacturing application.",
+      "tags": [
+        "thin films",
+        "semiconductors",
+        "interfaces",
+        "manufacturing"
+      ]
+    },
+    {
+      "id": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202",
+      "title": "Bond-breaking reactions have a surprising preference for loops",
+      "category": "scientific_news",
+      "url": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202",
+      "source": "Anne Trafton, MIT News",
+      "publishedDate": "2026-12-02",
+      "estimatedMinutes": 6,
+      "summary": "MIT researchers found that the enzymes and other reagents they studied preferentially cleaved ester bonds located in loops within polyester networks.",
+      "whyItMatters": "Network connectivity can influence chemical reactivity even when bonds are chemically similar; the finding may inform future work on polymer breakdown.",
+      "connection": "Offers a way to connect polymer structure, material properties and recycling research.",
+      "tags": [
+        "polymers",
+        "network topology",
+        "enzymes",
+        "recycling"
+      ]
+    }
+  ]
+}
