@@ -12,16 +12,16 @@ Research, technology and ideas worth exploring — from the atomic scale to the 
 
 ## THE LATEST ISSUE
 
-### [December 28, 2026 →](discoveries/2026-12-28.md)
+### [December 29, 2026 →](discoveries/2026-12-29.md)
 
-**FATIGUE & STEM** — [Tracking cracks in a titanium alloy](https://doi.org/10.1016/j.jmst.2026.03.025)  
-Microscopy connects dislocations and grain refinement to cyclic failure.
+**MICROSCOPY** — [A closer look at snow crystals](https://doi.org/10.1038/s44172-026-00840-z)  
+Optical and electron imaging reveal delicate structures without a coating.
 
-**ATOMIC IMAGING** — [What shapes contrast in conductive AFM?](https://doi.org/10.1038/s41467-026-79757-2)  
-The tip–sample junction changes what a graphite image reveals.
+**RESEARCH TO INDUSTRY** — [Crystalline dielectrics at wafer scale](https://doi.org/10.1038/s41563-026-02849-3)  
+A perspective on integrating thin crystalline films with 2D semiconductors.
 
-**NEW METHODS** — [Using light and electrons to see interfaces](https://doi.org/10.1126/sciadv.aee1951)  
-Near-field imaging follows nanostructures and electrodeposition.
+**POLYMERS** — [When bond breaking prefers a loop](https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202)  
+Network connectivity can influence how polyesters break down.
 
 ---
 
