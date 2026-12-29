@@ -1,59 +1,59 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "resources": [
     {
-      "id": "https://doi.org/10.1016/j.jmst.2026.03.025",
-      "title": "Cracking and fine grain area formation in a bimodal titanium alloy under very high cycle fatigue loading",
+      "id": "https://doi.org/10.1038/s44172-026-00840-z",
+      "title": "Native-state correlative light–electron microscopy of uncoated natural snow crystals",
       "category": "research_paper",
-      "url": "https://doi.org/10.1016/j.jmst.2026.03.025",
-      "source": "Liu et al., Journal of Materials Science & Technology",
-      "publishedDate": "2026-12-02",
+      "url": "https://doi.org/10.1038/s44172-026-00840-z",
+      "source": "Fujiwara et al., Communications Engineering",
+      "publishedDate": "2026-12-21",
       "estimatedMinutes": null,
-      "summary": "How do cracks and fine-grained regions form under very high-cycle fatigue? The researchers combine microstructural characterization with aberration-corrected STEM to study a titanium alloy across length scales.",
-      "whyItMatters": "The study links grain rotation, dislocations and local grain refinement to fatigue-related cracking; the journal lists an online date of December 2 and a December 1 issue date.",
-      "connection": "Connects recent fatigue and crack questions with atomic-scale characterization and mechanical behavior.",
+      "summary": "How can delicate snow crystals be studied without coating them? The researchers combined aligned optical microscopy and low-temperature scanning electron microscopy to observe individual crystals and their changing structures.",
+      "whyItMatters": "The method reveals surface and internal features while avoiding conductive coatings that could alter delicate samples.",
+      "connection": "Connects crystal growth, specimen preparation and correlative microscopy through a familiar natural material.",
       "tags": [
-        "fatigue",
-        "titanium alloys",
-        "STEM",
-        "dislocations"
+        "crystallography",
+        "scanning electron microscopy",
+        "cryo-microscopy",
+        "crystal growth"
       ]
     },
     {
-      "id": "https://doi.org/10.1038/s41467-026-79757-2",
-      "title": "Tip-sample junction states govern atomic-resolution contrast formation in conductive AFM of graphite",
-      "category": "research_paper",
-      "url": "https://doi.org/10.1038/s41467-026-79757-2",
-      "source": "Nature Communications",
-      "publishedDate": "2026-12-12",
+      "id": "https://doi.org/10.1038/s41563-026-02849-3",
+      "title": "Crystalline dielectrics at wafer scale",
+      "category": "scientific_news",
+      "url": "https://doi.org/10.1038/s41563-026-02849-3",
+      "source": "Wei Fan, Nature Materials",
+      "publishedDate": "2026-12-24",
       "estimatedMinutes": null,
-      "summary": "What determines atomic-resolution image contrast in conductive atomic force microscopy? Experiments on graphite show that the microscopic tip–sample junction changes the measured current and contrast.",
-      "whyItMatters": "The study illustrates why an atomic-resolution image must be interpreted with the measurement process in mind, not solely as a direct picture of structure.",
-      "connection": "Provides a complementary perspective on contrast formation and instrumentation alongside electron microscopy.",
+      "summary": "This News & Views article discusses research using wafer-scale single-crystal anatase titanium dioxide dielectric films with both n-type and p-type two-dimensional semiconductors.",
+      "whyItMatters": "It highlights how crystal quality and interface engineering can affect the integration of atomically thin semiconductors into complementary circuits.",
+      "connection": "Links materials characterization and crystalline interfaces to a potential semiconductor-manufacturing application.",
       "tags": [
-        "atomic force microscopy",
-        "image contrast",
-        "graphite",
-        "characterization"
+        "thin films",
+        "semiconductors",
+        "interfaces",
+        "manufacturing"
       ]
     },
     {
-      "id": "https://doi.org/10.1126/sciadv.aee1951",
-      "title": "Super-resolution optical near-field electron microscopy for biology and materials science",
-      "category": "research_paper",
-      "url": "https://doi.org/10.1126/sciadv.aee1951",
-      "source": "Zykov et al., Science Advances",
+      "id": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202",
+      "title": "Bond-breaking reactions have a surprising preference for loops",
+      "category": "scientific_news",
+      "url": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202",
+      "source": "Anne Trafton, MIT News",
       "publishedDate": "2026-12-02",
-      "estimatedMinutes": null,
-      "summary": "Can nanoscale optical signals be imaged without directly irradiating the sample with an electron beam? The authors use optical near-field electron microscopy to study metal nanostructures, bacteria in liquid and copper electrodeposition.",
-      "whyItMatters": "The demonstrated platform combines optical excitation and electron-based imaging to investigate interfaces in vacuum and liquid; molecular-resolution biological imaging remains a future aim.",
-      "connection": "Introduces an unconventional imaging method that connects microscopy, beam sensitivity and electrochemical materials processes.",
+      "estimatedMinutes": 6,
+      "summary": "MIT researchers found that the enzymes and other reagents they studied preferentially cleaved ester bonds located in loops within polyester networks.",
+      "whyItMatters": "Network connectivity can influence chemical reactivity even when bonds are chemically similar; the finding may inform future work on polymer breakdown.",
+      "connection": "Offers a way to connect polymer structure, material properties and recycling research.",
       "tags": [
-        "electron microscopy",
-        "optical near field",
-        "electrodeposition",
-        "nanomaterials"
+        "polymers",
+        "network topology",
+        "enzymes",
+        "recycling"
       ]
     }
   ]
