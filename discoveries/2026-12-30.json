@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "resources": [
+    {
+      "id": "https://doi.org/10.1038/s43246-026-01463-9",
+      "title": "Enhanced elevated-temperature strength in refractory complex concentrated alloys via temperature-induced transition from screw-to-edge dislocation control",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1038/s43246-026-01463-9",
+      "source": "Zakia et al., Communications Materials",
+      "publishedDate": "2026-12-08",
+      "estimatedMinutes": null,
+      "summary": "Why can a refractory alloy retain strength at high temperature? Tensile testing, in situ neutron scattering and TEM provide evidence for a proposed shift from screw- to edge-dislocation-controlled deformation in NbTaTiV.",
+      "whyItMatters": "The proposed mechanism links dislocation behavior to high-temperature strength and suggests a direction for designing structural alloys; the paper is an early accepted version.",
+      "connection": "Builds on screw and edge dislocations and recent work on elevated-temperature material behavior.",
+      "tags": [
+        "high-temperature strength",
+        "dislocations",
+        "alloys",
+        "TEM"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1038/s41467-026-80167-7",
+      "title": "In Situ nanoscale visualization of polarization-driven exsolution in solid oxide cells",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1038/s41467-026-80167-7",
+      "source": "Ma et al., Nature Communications",
+      "publishedDate": "2026-12-07",
+      "estimatedMinutes": null,
+      "summary": "How does electrical polarization change an oxide electrode? Using in situ environmental TEM, researchers observed iron-oxide nanoparticles and other phases emerge at a perovskite electrode surface.",
+      "whyItMatters": "The observations connect operating conditions to changes in electrode surface structure relevant to solid oxide cells; the paper is an early accepted version.",
+      "connection": "Links oxide materials, phase transformations and in situ TEM to energy technologies.",
+      "tags": [
+        "in situ TEM",
+        "oxides",
+        "perovskites",
+        "electrochemistry"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1038/s41467-026-81313-x",
+      "title": "A universal atomic scale framework for diffusion-driving interface void closure",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1038/s41467-026-81313-x",
+      "source": "Wang et al., Nature Communications",
+      "publishedDate": "2026-12-23",
+      "estimatedMinutes": null,
+      "summary": "How can atoms move to close a void at a material interface? The authors use atomistic simulations to examine competing diffusion pathways during void closure.",
+      "whyItMatters": "The model connects atomic transport to a process relevant to material joining and sintering; its broader applicability remains to be tested beyond the studied model system.",
+      "connection": "Connects diffusion, interfaces and computational materials science to manufacturing processes.",
+      "tags": [
+        "diffusion",
+        "interfaces",
+        "molecular dynamics",
+        "materials joining"
+      ]
+    }
+  ]
+}
