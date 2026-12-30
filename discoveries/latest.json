@@ -1,59 +1,59 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "resources": [
     {
-      "id": "https://doi.org/10.1038/s44172-026-00840-z",
-      "title": "Native-state correlative light–electron microscopy of uncoated natural snow crystals",
+      "id": "https://doi.org/10.1038/s43246-026-01463-9",
+      "title": "Enhanced elevated-temperature strength in refractory complex concentrated alloys via temperature-induced transition from screw-to-edge dislocation control",
       "category": "research_paper",
-      "url": "https://doi.org/10.1038/s44172-026-00840-z",
-      "source": "Fujiwara et al., Communications Engineering",
-      "publishedDate": "2026-12-21",
+      "url": "https://doi.org/10.1038/s43246-026-01463-9",
+      "source": "Zakia et al., Communications Materials",
+      "publishedDate": "2026-12-08",
       "estimatedMinutes": null,
-      "summary": "How can delicate snow crystals be studied without coating them? The researchers combined aligned optical microscopy and low-temperature scanning electron microscopy to observe individual crystals and their changing structures.",
-      "whyItMatters": "The method reveals surface and internal features while avoiding conductive coatings that could alter delicate samples.",
-      "connection": "Connects crystal growth, specimen preparation and correlative microscopy through a familiar natural material.",
+      "summary": "Why can a refractory alloy retain strength at high temperature? Tensile testing, in situ neutron scattering and TEM provide evidence for a proposed shift from screw- to edge-dislocation-controlled deformation in NbTaTiV.",
+      "whyItMatters": "The proposed mechanism links dislocation behavior to high-temperature strength and suggests a direction for designing structural alloys; the paper is an early accepted version.",
+      "connection": "Builds on screw and edge dislocations and recent work on elevated-temperature material behavior.",
       "tags": [
-        "crystallography",
-        "scanning electron microscopy",
-        "cryo-microscopy",
-        "crystal growth"
+        "high-temperature strength",
+        "dislocations",
+        "alloys",
+        "TEM"
       ]
     },
     {
-      "id": "https://doi.org/10.1038/s41563-026-02849-3",
-      "title": "Crystalline dielectrics at wafer scale",
-      "category": "scientific_news",
-      "url": "https://doi.org/10.1038/s41563-026-02849-3",
-      "source": "Wei Fan, Nature Materials",
-      "publishedDate": "2026-12-24",
+      "id": "https://doi.org/10.1038/s41467-026-80167-7",
+      "title": "In Situ nanoscale visualization of polarization-driven exsolution in solid oxide cells",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1038/s41467-026-80167-7",
+      "source": "Ma et al., Nature Communications",
+      "publishedDate": "2026-12-07",
       "estimatedMinutes": null,
-      "summary": "This News & Views article discusses research using wafer-scale single-crystal anatase titanium dioxide dielectric films with both n-type and p-type two-dimensional semiconductors.",
-      "whyItMatters": "It highlights how crystal quality and interface engineering can affect the integration of atomically thin semiconductors into complementary circuits.",
-      "connection": "Links materials characterization and crystalline interfaces to a potential semiconductor-manufacturing application.",
+      "summary": "How does electrical polarization change an oxide electrode? Using in situ environmental TEM, researchers observed iron-oxide nanoparticles and other phases emerge at a perovskite electrode surface.",
+      "whyItMatters": "The observations connect operating conditions to changes in electrode surface structure relevant to solid oxide cells; the paper is an early accepted version.",
+      "connection": "Links oxide materials, phase transformations and in situ TEM to energy technologies.",
       "tags": [
-        "thin films",
-        "semiconductors",
+        "in situ TEM",
+        "oxides",
+        "perovskites",
+        "electrochemistry"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1038/s41467-026-81313-x",
+      "title": "A universal atomic scale framework for diffusion-driving interface void closure",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1038/s41467-026-81313-x",
+      "source": "Wang et al., Nature Communications",
+      "publishedDate": "2026-12-23",
+      "estimatedMinutes": null,
+      "summary": "How can atoms move to close a void at a material interface? The authors use atomistic simulations to examine competing diffusion pathways during void closure.",
+      "whyItMatters": "The model connects atomic transport to a process relevant to material joining and sintering; its broader applicability remains to be tested beyond the studied model system.",
+      "connection": "Connects diffusion, interfaces and computational materials science to manufacturing processes.",
+      "tags": [
+        "diffusion",
         "interfaces",
-        "manufacturing"
-      ]
-    },
-    {
-      "id": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202",
-      "title": "Bond-breaking reactions have a surprising preference for loops",
-      "category": "scientific_news",
-      "url": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202",
-      "source": "Anne Trafton, MIT News",
-      "publishedDate": "2026-12-02",
-      "estimatedMinutes": 6,
-      "summary": "MIT researchers found that the enzymes and other reagents they studied preferentially cleaved ester bonds located in loops within polyester networks.",
-      "whyItMatters": "Network connectivity can influence chemical reactivity even when bonds are chemically similar; the finding may inform future work on polymer breakdown.",
-      "connection": "Offers a way to connect polymer structure, material properties and recycling research.",
-      "tags": [
-        "polymers",
-        "network topology",
-        "enzymes",
-        "recycling"
+        "molecular dynamics",
+        "materials joining"
       ]
     }
   ]
