@@ -12,16 +12,16 @@ Research, technology and ideas worth exploring — from the atomic scale to the 
 
 ## THE LATEST ISSUE
 
-### [December 29, 2026 →](discoveries/2026-12-29.md)
+### [December 30, 2026 →](discoveries/2026-12-30.md)
 
-**MICROSCOPY** — [A closer look at snow crystals](https://doi.org/10.1038/s44172-026-00840-z)  
-Optical and electron imaging reveal delicate structures without a coating.
+**HIGH-TEMPERATURE ALLOYS** — [How dislocations affect strength](https://doi.org/10.1038/s43246-026-01463-9)  
+A proposed change in deformation mechanism helps explain strength retention.
 
-**RESEARCH TO INDUSTRY** — [Crystalline dielectrics at wafer scale](https://doi.org/10.1038/s41563-026-02849-3)  
-A perspective on integrating thin crystalline films with 2D semiconductors.
+**IN SITU TEM** — [Watching an oxide electrode transform](https://doi.org/10.1038/s41467-026-80167-7)  
+Electrical polarization drives nanoscale surface changes.
 
-**POLYMERS** — [When bond breaking prefers a loop](https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202)  
-Network connectivity can influence how polyesters break down.
+**COMPUTATIONAL MATERIALS** — [Following atoms as interface voids close](https://doi.org/10.1038/s41467-026-81313-x)  
+Simulations explore diffusion pathways relevant to materials joining.
 
 ---
 
