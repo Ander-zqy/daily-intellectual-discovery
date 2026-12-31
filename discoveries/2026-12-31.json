@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "resources": [
+    {
+      "id": "https://doi.org/10.1021/acsnano.6c11761",
+      "title": "Four-Dimensional Scanning Transmission Electron Microscopy Nanoscale Phase Mapping of the Lithium-Metal Surface Passivation Layer",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1021/acsnano.6c11761",
+      "source": "Xu et al., ACS Nano",
+      "publishedDate": null,
+      "estimatedMinutes": null,
+      "summary": "How can beam-sensitive lithium surfaces be mapped? The authors combine low-dose 4D-STEM, data clustering and diffraction analysis to map crystalline phases in a lithium-filament passivation layer.",
+      "whyItMatters": "The workflow identifies lithium oxide and lithium hydroxide among the dominant crystalline phases, demonstrating a path from diffraction data to nanoscale phase maps; the journal issue is dated December 8, 2026.",
+      "connection": "Connects diffraction, beam damage and STEM data analysis to battery-material characterization.",
+      "tags": [
+        "4D-STEM",
+        "lithium metal",
+        "diffraction",
+        "beam damage"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1038/s41467-026-80716-0",
+      "title": "Metastability-enabled nanostructure design for superior strength and thermal stability in additively manufactured alloys",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1038/s41467-026-80716-0",
+      "source": "Nature Communications",
+      "publishedDate": "2026-12-22",
+      "estimatedMinutes": null,
+      "summary": "Can defects created during metal printing help form a stronger microstructure? The researchers apply heat treatment to a printed alloy and study how its inherited defects influence nanoprecipitation.",
+      "whyItMatters": "The tested processing sequence produces a strong two-phase nanostructure with delayed recrystallization, illustrating a possible connection between additive manufacturing and thermal stability.",
+      "connection": "Links printing, heat treatment, precipitate strengthening and mechanical properties; the paper is an early accepted version.",
+      "tags": [
+        "additive manufacturing",
+        "heat treatment",
+        "precipitates",
+        "mechanical properties"
+      ]
+    },
+    {
+      "id": "https://doi.org/10.1038/s41467-026-80673-8",
+      "title": "Interfacial Distortion of Nanoprecipitates Enables Cryogenic Strength-Ductility Synergy in Complex Concentrated Alloy",
+      "category": "research_paper",
+      "url": "https://doi.org/10.1038/s41467-026-80673-8",
+      "source": "Nature Communications",
+      "publishedDate": "2026-12-17",
+      "estimatedMinutes": null,
+      "summary": "How can an alloy combine strength and ductility at cryogenic temperatures? The authors study compositionally graded nanoprecipitates with distorted interfaces in a complex concentrated alloy.",
+      "whyItMatters": "They propose that the interfaces promote dislocation transmission while stacking faults impede dislocation motion, contributing to the measured combination of properties.",
+      "connection": "Connects dislocations, interfaces and the strength–ductility trade-off to low-temperature engineering; the paper is an early accepted version.",
+      "tags": [
+        "cryogenic materials",
+        "dislocations",
+        "precipitates",
+        "ductility"
+      ]
+    }
+  ]
+}
