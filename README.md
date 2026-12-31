@@ -12,16 +12,16 @@ Research, technology and ideas worth exploring — from the atomic scale to the 
 
 ## THE LATEST ISSUE
 
-### [December 30, 2026 →](discoveries/2026-12-30.md)
+### [December 31, 2026 →](discoveries/2026-12-31.md)
 
-**HIGH-TEMPERATURE ALLOYS** — [How dislocations affect strength](https://doi.org/10.1038/s43246-026-01463-9)  
-A proposed change in deformation mechanism helps explain strength retention.
+**4D-STEM** — [Mapping the phases on lithium metal](https://doi.org/10.1021/acsnano.6c11761)  
+Low-dose diffraction and data analysis reveal a battery surface layer.
 
-**IN SITU TEM** — [Watching an oxide electrode transform](https://doi.org/10.1038/s41467-026-80167-7)  
-Electrical polarization drives nanoscale surface changes.
+**ADDITIVE MANUFACTURING** — [Turning printed defects into a strengthening opportunity](https://doi.org/10.1038/s41467-026-80716-0)  
+Heat treatment creates precipitates in a printed alloy.
 
-**COMPUTATIONAL MATERIALS** — [Following atoms as interface voids close](https://doi.org/10.1038/s41467-026-81313-x)  
-Simulations explore diffusion pathways relevant to materials joining.
+**CRYOGENIC ALLOYS** — [Balancing strength and ductility at low temperatures](https://doi.org/10.1038/s41467-026-80673-8)  
+Distorted nanoprecipitate interfaces influence dislocation motion.
 
 ---
 
