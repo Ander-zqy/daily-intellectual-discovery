@@ -12,16 +12,16 @@ Research, technology and ideas worth exploring — from the atomic scale to the 
 
 ## THE LATEST ISSUE
 
-### [December 31, 2026 →](discoveries/2026-12-31.md)
+### [January 1, 2027 →](discoveries/2027-01-01.md)
 
-**4D-STEM** — [Mapping the phases on lithium metal](https://doi.org/10.1021/acsnano.6c11761)  
-Low-dose diffraction and data analysis reveal a battery surface layer.
+**ATOMIC IMAGING** — [Following oxygen through a polar transition](https://doi.org/10.1038/s41467-026-80296-z)  
+Electron ptychography reveals oxygen-related structure in zirconia.
 
-**ADDITIVE MANUFACTURING** — [Turning printed defects into a strengthening opportunity](https://doi.org/10.1038/s41467-026-80716-0)  
-Heat treatment creates precipitates in a printed alloy.
+**QUANTUM MICROSCOPY** — [Entangling an electron and a photon](https://doi.org/10.1038/s41567-026-03506-x)  
+A TEM experiment connects electron microscopy with quantum optics.
 
-**CRYOGENIC ALLOYS** — [Balancing strength and ductility at low temperatures](https://doi.org/10.1038/s41467-026-80673-8)  
-Distorted nanoprecipitate interfaces influence dislocation motion.
+**MATERIALS SYNTHESIS** — [Making atomically thin oxide sheets](https://doi.org/10.1038/s41563-026-02793-2)  
+An electron beam helps turn layered precursors into oxide monolayers.
 
 ---
 
