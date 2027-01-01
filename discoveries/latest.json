@@ -1,59 +1,59 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "resources": [
     {
-      "id": "https://doi.org/10.1021/acsnano.6c11761",
-      "title": "Four-Dimensional Scanning Transmission Electron Microscopy Nanoscale Phase Mapping of the Lithium-Metal Surface Passivation Layer",
+      "id": "https://doi.org/10.1038/s41467-026-80296-z",
+      "title": "Revealing oxygen-mediated polar transition at sub-0.2-Å resolution",
       "category": "research_paper",
-      "url": "https://doi.org/10.1021/acsnano.6c11761",
-      "source": "Xu et al., ACS Nano",
-      "publishedDate": null,
+      "url": "https://doi.org/10.1038/s41467-026-80296-z",
+      "source": "Wang et al., Nature Communications",
+      "publishedDate": "2026-12-16",
       "estimatedMinutes": null,
-      "summary": "How can beam-sensitive lithium surfaces be mapped? The authors combine low-dose 4D-STEM, data clustering and diffraction analysis to map crystalline phases in a lithium-filament passivation layer.",
-      "whyItMatters": "The workflow identifies lithium oxide and lithium hydroxide among the dominant crystalline phases, demonstrating a path from diffraction data to nanoscale phase maps; the journal issue is dated December 8, 2026.",
-      "connection": "Connects diffraction, beam damage and STEM data analysis to battery-material characterization.",
+      "summary": "How do oxygen atoms and vacancies influence a polar phase transition in zirconia? The authors use multislice electron ptychography to resolve atomic structures and propose an oxygen-vacancy-mediated transition pathway.",
+      "whyItMatters": "The study illustrates how phase-sensitive electron imaging can investigate light atoms and defects relevant to ferroelectric oxides; it is an early accepted version.",
+      "connection": "Directly connects recent questions about electron phase, light-element imaging and atomic-scale structural interpretation.",
       "tags": [
-        "4D-STEM",
-        "lithium metal",
-        "diffraction",
-        "beam damage"
+        "electron ptychography",
+        "oxygen vacancies",
+        "phase transitions",
+        "atomic imaging"
       ]
     },
     {
-      "id": "https://doi.org/10.1038/s41467-026-80716-0",
-      "title": "Metastability-enabled nanostructure design for superior strength and thermal stability in additively manufactured alloys",
+      "id": "https://doi.org/10.1038/s41567-026-03506-x",
+      "title": "Experimental demonstration of electron–photon entanglement",
       "category": "research_paper",
-      "url": "https://doi.org/10.1038/s41467-026-80716-0",
-      "source": "Nature Communications",
-      "publishedDate": "2026-12-22",
+      "url": "https://doi.org/10.1038/s41567-026-03506-x",
+      "source": "Preimesberger et al., Nature Physics",
+      "publishedDate": "2026-12-09",
       "estimatedMinutes": null,
-      "summary": "Can defects created during metal printing help form a stronger microstructure? The researchers apply heat treatment to a printed alloy and study how its inherited defects influence nanoprecipitation.",
-      "whyItMatters": "The tested processing sequence produces a strong two-phase nanostructure with delayed recrystallization, illustrating a possible connection between additive manufacturing and thermal stability.",
-      "connection": "Links printing, heat treatment, precipitate strengthening and mechanical properties; the paper is an early accepted version.",
+      "summary": "Can free electrons and photons become entangled in an electron microscope? The researchers use a TEM with a custom light-collection system to measure electron–photon correlations and demonstrate entanglement.",
+      "whyItMatters": "The experiment connects electron microscopy with quantum optics; using entanglement to improve imaging is a future possibility, not the imaging performance demonstrated here.",
+      "connection": "Offers an interdisciplinary extension of electron waves, measurement and microscopy.",
       "tags": [
-        "additive manufacturing",
-        "heat treatment",
-        "precipitates",
-        "mechanical properties"
+        "TEM",
+        "quantum optics",
+        "electron–photon interactions",
+        "imaging"
       ]
     },
     {
-      "id": "https://doi.org/10.1038/s41467-026-80673-8",
-      "title": "Interfacial Distortion of Nanoprecipitates Enables Cryogenic Strength-Ductility Synergy in Complex Concentrated Alloy",
+      "id": "https://doi.org/10.1038/s41563-026-02793-2",
+      "title": "Free-standing two-dimensional metal oxides at the single-atomic-layer limit",
       "category": "research_paper",
-      "url": "https://doi.org/10.1038/s41467-026-80673-8",
-      "source": "Nature Communications",
-      "publishedDate": "2026-12-17",
+      "url": "https://doi.org/10.1038/s41563-026-02793-2",
+      "source": "Gao et al., Nature Materials",
+      "publishedDate": "2026-10-29",
       "estimatedMinutes": null,
-      "summary": "How can an alloy combine strength and ductility at cryogenic temperatures? The authors study compositionally graded nanoprecipitates with distorted interfaces in a complex concentrated alloy.",
-      "whyItMatters": "They propose that the interfaces promote dislocation transmission while stacking faults impede dislocation motion, contributing to the measured combination of properties.",
-      "connection": "Connects dislocations, interfaces and the strength–ductility trade-off to low-temperature engineering; the paper is an early accepted version.",
+      "summary": "Can free-standing metal oxides be made one atomic layer thick? Researchers use electron-beam-induced removal of halogens from layered precursors to create and characterize ultrathin oxide sheets.",
+      "whyItMatters": "The work illustrates a controlled use of an electron beam to fabricate materials and study their structure; this is an older October paper selected for its relevance.",
+      "connection": "Connects atomic imaging, beam–sample interactions and two-dimensional oxide materials.",
       "tags": [
-        "cryogenic materials",
-        "dislocations",
-        "precipitates",
-        "ductility"
+        "STEM",
+        "2D materials",
+        "metal oxides",
+        "electron beam"
       ]
     }
   ]
