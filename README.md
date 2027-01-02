@@ -12,16 +12,16 @@ Research, technology and ideas worth exploring — from the atomic scale to the 
 
 ## THE LATEST ISSUE
 
-### [January 1, 2027 →](discoveries/2027-01-01.md)
+### [January 2, 2027 →](discoveries/2027-01-02.md)
 
-**ATOMIC IMAGING** — [Following oxygen through a polar transition](https://doi.org/10.1038/s41467-026-80296-z)  
-Electron ptychography reveals oxygen-related structure in zirconia.
+**ATOMIC IMAGING** — [Locating carbon atoms in three dimensions](https://doi.org/10.1038/s41565-026-02316-9)  
+Ptychography and tomography reveal a light-element structure.
 
-**QUANTUM MICROSCOPY** — [Entangling an electron and a photon](https://doi.org/10.1038/s41567-026-03506-x)  
-A TEM experiment connects electron microscopy with quantum optics.
+**DISLOCATIONS & 4D-STEM** — [Twisting an oxide into a new interface](https://doi.org/10.1038/s41586-026-11330-9)  
+A screw-dislocation network shapes local polarization.
 
-**MATERIALS SYNTHESIS** — [Making atomically thin oxide sheets](https://doi.org/10.1038/s41563-026-02793-2)  
-An electron beam helps turn layered precursors into oxide monolayers.
+**SCIENTIFIC AI** — [Identifying unknown molecules](https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209)  
+Predicted fragmentation patterns help interpret measurements.
 
 ---
 
