@@ -1,59 +1,59 @@
 {
   "schemaVersion": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "resources": [
     {
-      "id": "https://doi.org/10.1038/s41467-026-80296-z",
-      "title": "Revealing oxygen-mediated polar transition at sub-0.2-Å resolution",
+      "id": "https://doi.org/10.1038/s41565-026-02316-9",
+      "title": "Three-dimensional imaging of individual carbon atoms",
       "category": "research_paper",
-      "url": "https://doi.org/10.1038/s41467-026-80296-z",
-      "source": "Wang et al., Nature Communications",
-      "publishedDate": "2026-12-16",
+      "url": "https://doi.org/10.1038/s41565-026-02316-9",
+      "source": "Nature Nanotechnology",
+      "publishedDate": "2026-11-03",
       "estimatedMinutes": null,
-      "summary": "How do oxygen atoms and vacancies influence a polar phase transition in zirconia? The authors use multislice electron ptychography to resolve atomic structures and propose an oxygen-vacancy-mediated transition pathway.",
-      "whyItMatters": "The study illustrates how phase-sensitive electron imaging can investigate light atoms and defects relevant to ferroelectric oxides; it is an early accepted version.",
-      "connection": "Directly connects recent questions about electron phase, light-element imaging and atomic-scale structural interpretation.",
+      "summary": "Can individual light atoms be localized in three dimensions? Researchers combine electron ptychography with atomic electron tomography to reconstruct carbon positions in twisted bilayer graphene.",
+      "whyItMatters": "The study demonstrates a way to relate 3D atomic structure to light-element materials; this November paper is selected for its relevance.",
+      "connection": "Connects phase retrieval, diffraction and the difficulty of imaging light atoms.",
       "tags": [
         "electron ptychography",
-        "oxygen vacancies",
-        "phase transitions",
+        "electron tomography",
+        "carbon",
         "atomic imaging"
       ]
     },
     {
-      "id": "https://doi.org/10.1038/s41567-026-03506-x",
-      "title": "Experimental demonstration of electron–photon entanglement",
+      "id": "https://doi.org/10.1038/s41586-026-11330-9",
+      "title": "Designing dislocation-driven polar vortex networks in twisted perovskites",
       "category": "research_paper",
-      "url": "https://doi.org/10.1038/s41567-026-03506-x",
-      "source": "Preimesberger et al., Nature Physics",
-      "publishedDate": "2026-12-09",
+      "url": "https://doi.org/10.1038/s41586-026-11330-9",
+      "source": "Sandholt et al., Nature",
+      "publishedDate": "2026-11-18",
       "estimatedMinutes": null,
-      "summary": "Can free electrons and photons become entangled in an electron microscope? The researchers use a TEM with a custom light-collection system to measure electron–photon correlations and demonstrate entanglement.",
-      "whyItMatters": "The experiment connects electron microscopy with quantum optics; using entanglement to improve imaging is a future possibility, not the imaging performance demonstrated here.",
-      "connection": "Offers an interdisciplinary extension of electron waves, measurement and microscopy.",
+      "summary": "How does twisting oxide layers affect their interfaces? Researchers combine 4D-STEM and simulations to study a network of screw dislocations and associated polar vortices in twisted strontium titanate.",
+      "whyItMatters": "The study links dislocation networks to local electrical structure, suggesting a way to engineer oxide properties; it was published online in November.",
+      "connection": "Connects screw dislocations and electron microscopy to an unfamiliar class of functional materials.",
       "tags": [
-        "TEM",
-        "quantum optics",
-        "electron–photon interactions",
-        "imaging"
+        "dislocations",
+        "4D-STEM",
+        "perovskites",
+        "interfaces"
       ]
     },
     {
-      "id": "https://doi.org/10.1038/s41563-026-02793-2",
-      "title": "Free-standing two-dimensional metal oxides at the single-atomic-layer limit",
-      "category": "research_paper",
-      "url": "https://doi.org/10.1038/s41563-026-02793-2",
-      "source": "Gao et al., Nature Materials",
-      "publishedDate": "2026-10-29",
-      "estimatedMinutes": null,
-      "summary": "Can free-standing metal oxides be made one atomic layer thick? Researchers use electron-beam-induced removal of halogens from layered precursors to create and characterize ultrathin oxide sheets.",
-      "whyItMatters": "The work illustrates a controlled use of an electron beam to fabricate materials and study their structure; this is an older October paper selected for its relevance.",
-      "connection": "Connects atomic imaging, beam–sample interactions and two-dimensional oxide materials.",
+      "id": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "title": "A better way to identify unknown molecules",
+      "category": "scientific_news",
+      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "source": "Adam Zewe, MIT News",
+      "publishedDate": "2026-12-09",
+      "estimatedMinutes": 6,
+      "summary": "MIT researchers describe ICEBERG 2.0, a model that predicts molecular fragmentation patterns to help rank candidate structures from tandem mass spectrometry data.",
+      "whyItMatters": "It demonstrates how a scientific AI tool can use chemical constraints and experimental measurements to narrow down an identification problem.",
+      "connection": "Provides a broader example of computational characterization and the distinction between model predictions and measured signals.",
       "tags": [
-        "STEM",
-        "2D materials",
-        "metal oxides",
-        "electron beam"
+        "artificial intelligence",
+        "mass spectrometry",
+        "scientific tools",
+        "molecular identification"
       ]
     }
   ]
